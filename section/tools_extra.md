@@ -153,6 +153,7 @@ databricks-dolly-15k: Instruction-Tuned [🤗](https://huggingface.co/datasets/d
 - [Prometheus: Inducing Fine-grained Evaluation Capability in Language Models📑](https://arxiv.org/abs/2310.08491): We utilize the FEEDBACK COLLECTION, a novel dataset, to train PROMETHEUS, an open-source large language model with 13 billion parameters, designed specifically for evaluation tasks. [12 Oct 2023]
 - [The Leaderboard Illusion📑](https://arxiv.org/abs/2504.20879):💡Chatbot Arena's benchmarking is skewed by selective disclosures, private testing advantages, and data access asymmetries, leading to overfitting and unfair model rankings. [29 Apr 2025]
 - [Verifiers](https://github.com/PrimeIntellect-ai/verifiers) - Library of reinforcement-learning environments and evaluators. [Jan 2025] ![**github stars**](https://img.shields.io/github/stars/PrimeIntellect-ai/verifiers?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
+- [When AI Benchmarks Plateau: A Systematic Study of Benchmark Saturation📑](https://arxiv.org/abs/2602.16763): Analyzes when language model benchmarks stop distinguishing among models. [Feb 2026]
 
 ### **LLM Evaluation Benchmarks**
 
@@ -208,6 +209,7 @@ databricks-dolly-15k: Instruction-Tuned [🤗](https://huggingface.co/datasets/d
 - [AgentDojo📑](https://arxiv.org/abs/2406.13352): Extensible environment for measuring prompt-injection attacks and defenses in tool-using agents across realistic workspace, travel, and banking tasks. / [git](https://github.com/ethz-spylab/agentdojo) [19 Jun 2024]
  ![**github stars**](https://img.shields.io/github/stars/ethz-spylab/agentdojo?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [GAIA: A Benchmark for General AI Assistants📑](https://arxiv.org/abs/2311.12983): 466 real-world questions requiring reasoning, multimodality, web browsing, and tool use; designed to be simple for people but challenging for AI assistants. [21 Nov 2023]
+- [Harbor Hub Datasets](https://hub.harborframework.com/datasets): Catalog for discovering datasets used to evaluate agents.
 - [LiveCodeBench Pro](https://huggingface.co/spaces/LiveCodeBench/leaderboard): Algorithmic coding problems. (Gemini 3: Elo 2,439)
 - [OSWorld📑](https://arxiv.org/abs/2404.07972):💡Benchmark for multimodal agents completing open-ended tasks in real Ubuntu, Windows, and macOS environments, with execution-based evaluation. / [git](https://github.com/xlang-ai/OSWorld) [11 Apr 2024]
  ![**github stars**](https://img.shields.io/github/stars/xlang-ai/OSWorld?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)

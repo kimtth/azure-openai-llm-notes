@@ -1,15 +1,16 @@
 ## Azure OpenAI & Copilot — Archived Repositories
 
-Checked: **2026-11-04**.
+Checked: **2026-12-02**.
 
-This archive preserves 38 original entries from [Azure OpenAI & Copilot](azure.md), including their descriptions, dates, badges, and continuation text. Only repositories confirmed as `isArchived: true` by authenticated GitHub GraphQL metadata, or whose GitHub repository no longer exists (HTTP 404), are moved here, as are services retired or scheduled for retirement by Microsoft (marked **Retired** or **Retiring**). Inactivity, last commit date, and HTTP status are not archive criteria; non-archived repositories remain in the main list regardless of activity.
+This archive preserves 45 original entries from [Azure OpenAI & Copilot](azure.md), including their descriptions, dates, badges, and continuation text. It covers repositories that GitHub marks as archived (`isArchived: true`) or that are confirmed unavailable (HTTP 404), and services Microsoft has retired or scheduled for retirement (marked **Retired** or **Retiring**). Inactivity alone is not an archive criterion.
 
 
 ## AI Platform & Services
 
 Source section: [AI Platform & Services](azure.md#ai-platform--services).
 
-- [Assistants API](https://techcommunity.microsoft.com/t5/ai-azure-ai-services-blog/azure-openai-service-announces-assistants-api-new-models-for/ba-p/4049940) - Code Interpreter, Function calling, Knowledge retrieval tool, and Threads. (06 Feb 2024) **Retired:** The Azure OpenAI Assistants API was scheduled for retirement on August 26, 2026; migrate to Foundry Agents or the Responses API.
+- [Assistants API](https://techcommunity.microsoft.com/t5/ai-azure-ai-services-blog/azure-openai-service-announces-assistants-api-new-models-for/ba-p/4049940) - Code Interpreter, Function calling, Knowledge retrieval tool, and Threads. (06 Feb 2024) **Retired:** The Azure OpenAI Assistants API [was retired on August 26, 2026](https://learn.microsoft.com/en-us/azure/foundry/how-to/navigate-from-classic); migrate to Foundry Agents or the Responses API.
+- [Foundry-Local](https://github.com/microsoft/Foundry-Local) - Local-first dev setup for Microsoft Foundry projects. ![**github stars**](https://img.shields.io/github/stars/microsoft/Foundry-Local?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000) (Mar 2025) **Repository unavailable:** The GitHub link returned HTTP 404; the product documentation remains available.
 
 ## IQ, Data & Memory
 
@@ -21,6 +22,9 @@ Source section: [IQ, Data & Memory](azure.md#iq-data--memory).
 
 Source section: [Agents & Context Engineering](azure.md#agents--context-engineering).
 
+- [AutoGen](https://github.com/microsoft/autogen) - Customizable multi-agent conversation and tool orchestration framework (community AG2 and Microsoft variants). ![**github stars**](https://img.shields.io/github/stars/microsoft/autogen?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000) (Mar 2023)
+- [Azure AI Agent Service](https://techcommunity.microsoft.com/blog/azure-ai-services-blog/introducing-azure-ai-agent-service/4298357) - Managed agent service in Azure AI Foundry. (19 Nov 2024) **Retiring:** [Foundry Agent Service (classic)](https://learn.microsoft.com/en-us/azure/foundry-classic/agents/whats-new) retires on March 31, 2027.
+- [Azure AI Foundry Agent Service](https://techcommunity.microsoft.com/blog/azure-ai-services-blog/announcing-general-availability-of-azure-ai-foundry-agent-service/4414352) - Managed service for creating enterprise-grade, multi-agent systems; offers Prompt, Workflow, and Hosted agent types. (20 May 2025) **Retiring:** [Foundry Agent Service (classic)](https://learn.microsoft.com/en-us/azure/foundry-classic/agents/whats-new) retires on March 31, 2027.
 - [GenAIScript](https://github.com/microsoft/genaiscript) - JavaScript framework to orchestrate LLM calls, tools, and data in unified scripts. (Aug 2023) ![**github stars**](https://img.shields.io/github/stars/microsoft/genaiscript?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [LMOps](https://github.com/microsoft/LMOps) - Toolkit for optimizing and evaluating prompt quality across multimodal scenarios. (Dec 2022) ![**github stars**](https://img.shields.io/github/stars/microsoft/LMOps?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [Prompt Engine](https://github.com/microsoft/prompt-engine) - Utilities for systematic prompt authoring and experimentation (Python variant available). (Jun 2022) ![**github stars**](https://img.shields.io/github/stars/microsoft/prompt-engine?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
@@ -34,6 +38,7 @@ Source section: [Agents & Context Engineering](azure.md#agents--context-engineer
 Source section: [Developer Tools, MCP & .NET](azure.md#developer-tools-mcp--net).
 
 - [AIShell](https://github.com/PowerShell/AIShell) - Interactive PowerShell shell integrating AI-assisted command workflows. (Apr 2023) ![**github stars**](https://img.shields.io/github/stars/PowerShell/AIShell?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
+- [Azure OpenAI API Simulator](https://github.com/microsoft/aoai-api-simulator/) - Simulates model APIs for testing applications without live inference calls. ![**github stars**](https://img.shields.io/github/stars/microsoft/aoai-api-simulator?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000) (Jun 2024)
 - [GitHub Copilot Chat for VS Code](https://github.com/microsoft/vscode-copilot-chat) - In-editor contextual multi-turn AI assistance. (June 2025) ![**github stars**](https://img.shields.io/github/stars/microsoft/vscode-copilot-chat?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 
 ## Architecture & Reference Designs
@@ -75,5 +80,12 @@ Source section: [Solution Accelerators & Samples](azure.md#solution-accelerators
 Source section: [Learning Resources & Workshops](azure.md#learning-resources--workshops).
 
 - [AI Developer](https://github.com/microsoft/ai-developer) - Challenges for Learning Azure AI Foundry and Semantic Kernel Fundamentals. (Oct 2024) ![**github stars**](https://img.shields.io/github/stars/microsoft/ai-developer?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
+- [Automated Compliance Agents Hackathon](https://github.com/microsoft/azure-trust-agents) - Hands-on hackathon challenges for multi-agent financial compliance workflows. ![**github stars**](https://img.shields.io/github/stars/microsoft/azure-trust-agents?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000) (Sep 2025)
 - [Build AI Solutions with Azure AI Foundry](https://github.com/microsoft/aitour-concept-to-creation-ai-studio) - Sample code and materials for building generative-AI solutions with Azure AI Foundry / Azure AI Studio, including prompt-engineering examples and workflows. (Jul 2024) ![**github stars**](https://img.shields.io/github/stars/microsoft/aitour-concept-to-creation-ai-studio?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [Microsoft AI Tour](https://github.com/microsoft/aitour-repo-principal-list) - A session and workshop how to best leverage AI. (Aug 2024) ![**github stars**](https://img.shields.io/github/stars/microsoft/aitour-repo-principal-list?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
+
+## Microsoft Research
+
+Source section: [Microsoft Research](azure.md#microsoft-research).
+
+- [PIKE-RAG](https://github.com/microsoft/PIKE-RAG) - Specialized Knowledge & Rationale Augmentation Generation. ![**github stars**](https://img.shields.io/github/stars/microsoft/PIKE-RAG?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000) (20 Jan 2025)

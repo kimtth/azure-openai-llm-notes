@@ -1,6 +1,6 @@
 # Archived AI Applications
 
-Checked: **2026-11-04**. Inactivity cutoff: **2025-11-04 00:00:00 UTC**.
+Checked: **2026-12-02**. Inactivity cutoff: **2025-12-02 00:00:00 UTC**.
 
 Archived means GitHub marks the repository as archived.
 
@@ -18,6 +18,9 @@ Source section: [RAG Application](applications.md#rag-application).
 - [Cognita](https://github.com/truefoundry/cognita): RAG (Retrieval Augmented Generation) Framework for building modular, open-source applications [Jul 2023] ![**github stars**](https://img.shields.io/github/stars/truefoundry/cognita?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [Dialoqbase](https://github.com/n4ze3m/dialoqbase): Create custom chatbots with your own knowledge base using PostgreSQL. [Jun 2023]
 - [KnowledgeGPT](https://github.com/mmz-001/knowledge_gpt): Upload your documents and get answers to your questions, with citations. [Jan 2023]
+- [Marqo](https://github.com/marqo-ai/marqo): Tensor search for humans [Aug 2022] ![**github stars**](https://img.shields.io/github/stars/marqo-ai/marqo?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
+- [RAG capabilities of LlamaIndex to QA about SEC 10-K & 10-Q documents](https://github.com/run-llama/sec-insights): A real world full-stack application using LlamaIndex [Sep 2023] ![**github stars**](https://img.shields.io/github/stars/run-llama/sec-insights?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
+- [RAGApp](https://github.com/ragapp/ragapp): Agentic RAG. Custom GPTs, but deployable in your own cloud infrastructure using Docker. [Apr 2024] ![**github stars**](https://img.shields.io/github/stars/ragapp/ragapp?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [RAGFoundry](https://github.com/IntelLabs/RAGFoundry): A library designed to improve LLMs ability to use external information by fine-tuning models on specially created RAG-augmented datasets. [5 Aug 2024] ![**github stars**](https://img.shields.io/github/stars/IntelLabs/RAGFoundry?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [Verba](https://github.com/weaviate/Verba): Retrieval Augmented Generation (RAG) chatbot powered by Weaviate [Jul 2023] ![**github stars**](https://img.shields.io/github/stars/weaviate/Verba?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 
@@ -51,6 +54,7 @@ Source section: [Observability & LLMOps](applications.md#observability--llmops).
 Source section: [SDKs, Integration & ML Libraries](applications.md#sdks-integration--ml-libraries).
 
 - [fastText](https://github.com/facebookresearch/fastText): A library for efficient learning of word representations and sentence classification [Aug 2016].
+- [SwarmZero](https://github.com/swarmzero/swarmzero): SDK for building AI agents and agent swarms with integration-focused tooling. [Aug 2024] ![**github stars**](https://img.shields.io/github/stars/swarmzero/swarmzero?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 
 ### Training & Fine-tuning
 
@@ -68,7 +72,6 @@ Source section: [UI & No-Code Tool](applications.md#ui--no-code-tool).
 - [chainlit](https://github.com/Chainlit/chainlit):💡Build production-ready Conversational AI applications in minutes. [Mar 2023]
 - [daggr](https://github.com/gradio-app/daggr): Gradio-based AI workflow builder with interactive node visualizations. [Jan 2026] ![**github stars**](https://img.shields.io/github/stars/gradio-app/daggr?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [Flowise](https://github.com/FlowiseAI/Flowise):💡Drag & drop UI to build your customized LLM flow [Apr 2023] ![**github stars**](https://img.shields.io/github/stars/FlowiseAI/Flowise?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
-- [knowledge](https://github.com/KnowledgeCanvas/knowledge): Tool for saving, searching, accessing, and exploring websites and files. Electron based app, built-in Chromium browser, knowledge graph [Jul 2021] ![**github stars**](https://img.shields.io/github/stars/KnowledgeCanvas/knowledge?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000).
 - [mesop](https://github.com/mesop-dev/mesop): Rapidly build AI apps in Python [Oct 2023] ![**github stars**](https://img.shields.io/github/stars/mesop-dev/mesop?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [Open Agent Platform](https://github.com/langchain-ai/open-agent-platform): Langchain. An open-source, no-code agent building platform. [Apr 2025] ![**github stars**](https://img.shields.io/github/stars/langchain-ai/open-agent-platform?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000).
 
@@ -77,6 +80,7 @@ Source section: [UI & No-Code Tool](applications.md#ui--no-code-tool).
 Source section: [Computer & Browser use](applications.md#computer--browser-use).
 
 - [Open Operator](https://github.com/browserbase/open-operator): a web agent based on Browserbase [24 Jan 2025] ![**github stars**](https://img.shields.io/github/stars/browserbase/open-operator?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
+- [UI-TARS📑](https://arxiv.org/abs/2501.12326): An agent model built on Qwen-2-VL for seamless GUI interaction, by ByteDance. / [git](https://github.com/bytedance/UI-TARS) / Application / [git](https://github.com/bytedance/UI-TARS-desktop) ![**github stars**](https://img.shields.io/github/stars/bytedance/UI-TARS-desktop?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000) [21 Jan 2025]
 
 ### Model Context Protocol (MCP)
 
@@ -117,16 +121,16 @@ Source section: [Memory](applications.md#memory).
 
 Source section: [RAG Application](applications.md#rag-application).
 
+- [Azure RAG with Vision Application Framework](https://github.com/Azure-Samples/rag-as-a-service-with-vision) [Mar 2024] ![**github stars**](https://img.shields.io/github/stars/Azure-Samples/rag-as-a-service-with-vision?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - Demystifying Advanced RAG Pipelines: An LLM-powered advanced RAG pipeline built from scratch / [git](https://github.com/pchunduri6/rag-demystified) [19 Oct 2023] ![**github stars**](https://img.shields.io/github/stars/pchunduri6/rag-demystified?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [Fireplexity](https://github.com/mendableai/fireplexity): AI search engine by Firecrawl's search API [Jun 2025] ![**github stars**](https://img.shields.io/github/stars/mendableai/fireplexity?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [Gemini-Search](https://github.com/ammaarreshi/Gemini-Search): Perplexity style AI Search engine clone built with Gemini [Jan 2025] ![**github stars**](https://img.shields.io/github/stars/ammaarreshi/Gemini-Search?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [localGPT-Vision](https://github.com/PromtEngineer/localGPT-Vision): an end-to-end vision-based Retrieval-Augmented Generation (RAG) system. [Oct 2024] ![**github stars**](https://img.shields.io/github/stars/PromtEngineer/localGPT-Vision?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
+- [MedGraphRAG📑](https://arxiv.org/abs/2408.04187): MedGraphRAG outperforms the previous SOTA model, [Medprompt📑](https://arxiv.org/abs/2311.16452), by 1.1%. / [git](https://github.com/medicinetoken/medical-graph-rag) [8 Aug 2024] ![**github stars**](https://img.shields.io/github/stars/medicinetoken/medical-graph-rag?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [MindSearch](https://github.com/InternLM/MindSearch): An open-source AI Search Engine Framework [Jul 2024] ![**github stars**](https://img.shields.io/github/stars/InternLM/MindSearch?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [MiniRAG](https://github.com/HKUDS/MiniRAG): RAG through heterogeneous graph indexing and lightweight topology-enhanced retrieval. [Jan 2025] ![**github stars**](https://img.shields.io/github/stars/HKUDS/MiniRAG?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
-- [quivr](https://github.com/QuivrHQ/quivr): A personal productivity assistant (RAG). Chat with your docs (PDF, CSV, ...) [May 2023] ![**github stars**](https://img.shields.io/github/stars/QuivrHQ/quivr?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
-- [RAG Builder](https://github.com/KruxAI/ragbuilder): Automatically create an optimal production-ready Retrieval-Augmented Generation (RAG) setup for your data. [Jun 2024] ![**github stars**](https://img.shields.io/github/stars/KruxAI/ragbuilder?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
-- [RAG capabilities of LlamaIndex to QA about SEC 10-K & 10-Q documents](https://github.com/run-llama/sec-insights): A real world full-stack application using LlamaIndex [Sep 2023] ![**github stars**](https://img.shields.io/github/stars/run-llama/sec-insights?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
-- [RAGApp](https://github.com/ragapp/ragapp): Agentic RAG. Custom GPTs, but deployable in your own cloud infrastructure using Docker. [Apr 2024] ![**github stars**](https://img.shields.io/github/stars/ragapp/ragapp?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
+- [R2R (Reason to Retrieve)](https://github.com/SciPhi-AI/R2R): Agentic Retrieval-Augmented Generation (RAG) with a RESTful API. [Feb 2024] ![**github stars**](https://img.shields.io/github/stars/SciPhi-AI/R2R?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
+- [RAGChecker📑](https://arxiv.org/abs/2408.08067): A Fine-grained Framework For Diagnosing RAG / [git](https://github.com/amazon-science/RAGChecker) [15 Aug 2024] ![**github stars**](https://img.shields.io/github/stars/amazon-science/RAGChecker?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [RAGxplorer](https://github.com/gabrielchua/RAGxplorer): Visualizing document chunks and the queries in the embedding space. [Jan 2024] ![**github stars**](https://img.shields.io/github/stars/gabrielchua/RAGxplorer?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [smartrag](https://github.com/aymenfurter/smartrag): Deep Research through Multi-Agents, using GraphRAG. [Jun 2024] ![**github stars**](https://img.shields.io/github/stars/aymenfurter/smartrag?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 
@@ -154,12 +158,6 @@ Source section: [Additional Agent Framework](applications.md#additional-agent-fr
 - [OpenAgents](https://github.com/xlang-ai/OpenAgents): Three distinct agents: Data Agent for data analysis, Plugins Agent for plugin integration, and Web Agent for autonomous web browsing. [Aug 2023] ![**github stars**](https://img.shields.io/github/stars/xlang-ai/OpenAgents?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [SuperAGI](https://github.com/TransformerOptimus/SuperAGI): Autonomous AI Agents framework [May 2023] ![**github stars**](https://img.shields.io/github/stars/TransformerOptimus/SuperAGI?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000).
 - [TaskingAI](https://github.com/TaskingAI/TaskingAI): A BaaS (Backend as a Service) platform for LLM-based Agent Development and Deployment. [Jan 2024] ![**github stars**](https://img.shields.io/github/stars/TaskingAI/TaskingAI?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000).
-
-### Data & Analytics Agents
-
-Source section: [Data & Analytics Agents](applications.md#data--analytics-agents).
-
-- [pyspark-ai](https://github.com/pyspark-ai/pyspark-ai): English instructions and compile them into PySpark objects like DataFrames. [Apr 2023]
 
 ### Data Processing & OCR
 
@@ -216,7 +214,6 @@ Source section: [SDKs, Integration & ML Libraries](applications.md#sdks-integrat
 - [GenAI Cookbook](https://github.com/dmatrix/genai-cookbook): A mixture of Gen AI cookbook recipes for Gen AI applications. [Nov 2023] ![**github stars**](https://img.shields.io/github/stars/dmatrix/genai-cookbook?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000).
 - [MiniChain](https://github.com/srush/MiniChain): A tiny library for coding with llm [Feb 2023].
 - [Prompting Framework Survey](https://github.com/lxx0628/Prompting-Framework-Survey): Prompting Frameworks for Large Language Models: A Survey [Nov 2023].
-- [SwarmZero](https://github.com/swarmzero/swarmzero): SDK for building AI agents and agent swarms with integration-focused tooling. [Aug 2024] ![**github stars**](https://img.shields.io/github/stars/swarmzero/swarmzero?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [ThinkGPT](https://github.com/jina-ai/thinkgpt): Chain of Thoughts library [Apr 2023].
 
 ### Training & Fine-tuning
@@ -248,11 +245,9 @@ Source section: [Computer & Browser use](applications.md#computer--browser-use).
 
 - [ACU - Awesome Agents for Computer Use](https://github.com/francedot/acu) ![**github stars**](https://img.shields.io/github/stars/francedot/acu?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [Agent.exe](https://github.com/corbt/agent.exe): Electron app to use computer use APIs. [Oct 2024] ![**github stars**](https://img.shields.io/github/stars/corbt/agent.exe?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
-- [CogAgent](https://github.com/THUDM/CogAgent): An open-sourced end-to-end VLM-based GUI Agent [Dec 2023] ![**github stars**](https://img.shields.io/github/stars/THUDM/CogAgent?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [Computer Use OOTB](https://github.com/showlab/computer_use_ootb): Out-of-the-box (OOTB) GUI Agent for Windows and macOS. [Oct 2024] ![**github stars**](https://img.shields.io/github/stars/showlab/computer_use_ootb?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [LaVague](https://github.com/lavague-ai/LaVague): Large Action Model framework to develop AI Web Agents. Generate Selenium code. [Feb 2024] ![**github stars**](https://img.shields.io/github/stars/lavague-ai/LaVague?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000).
 - [SeeAct](https://osu-nlp-group.github.io/SeeAct): GPT-4V(ision) is a web agent for grounded browser interaction. / [git](https://github.com/OSU-NLP-Group/SeeAct) [Jan 2024] ![**github stars**](https://img.shields.io/github/stars/OSU-NLP-Group/SeeAct?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
-- [Self-Operating Computer Framework](https://github.com/OthersideAI/self-operating-computer): A framework to enable multimodal models to operate a computer. [Nov 2023] ![**github stars**](https://img.shields.io/github/stars/OthersideAI/self-operating-computer?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [TaxyAI/browser-extension](https://github.com/TaxyAI/browser-extension): Browser Automation by Chrome debugger API and Prompt > `src/helpers/determineNextAction.ts` [Mar 2023].
 
 ### Model Context Protocol (MCP)
@@ -284,7 +279,6 @@ Source section: [Deep Research](applications.md#deep-research).
 
 - [Agent Laboratory](https://github.com/SamuelSchmidgall/AgentLaboratory): E2E autonomous research workflow. Using LLM Agents as Research Assistants. [8 Jan 2025] ![**github stars**](https://img.shields.io/github/stars/SamuelSchmidgall/AgentLaboratory?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [ASearcher](https://github.com/inclusionAI/ASearcher): ASearcher: An Open-Source Large-Scale Reinforcement Learning Project for Search Agents [11 Aug 2025] ![**github stars**](https://img.shields.io/github/stars/inclusionAI/ASearcher?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
-- [GPT Newspaper](https://github.com/assafelovic/gpt-newspaper): Autonomous agent designed to create personalized newspapers [Jan 2024]
 - [gpt-code-ui](https://github.com/ricklamers/gpt-code-ui) An open source implementation of OpenAI's ChatGPT Code interpreter. [May 2023] ![**github stars**](https://img.shields.io/github/stars/ricklamers/gpt-code-ui?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [MLAB ResearchAgent](https://github.com/snap-stanford/MLAgentBench): Evaluating Language Agents on Machine Learning Experimentation [Aug 2023] ![**github stars**](https://img.shields.io/github/stars/snap-stanford/MLAgentBench?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [OpenDeepSearch](https://github.com/sentient-agi/OpenDeepSearch): deep web search and retrieval, optimized for use with Hugging Face's SmolAgents ecosystem [Mar 2025] ![**github stars**](https://img.shields.io/github/stars/sentient-agi/OpenDeepSearch?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)

@@ -24,7 +24,7 @@ description: "Refresh the LLM landscape paper pool (section/x_llm_papers.md) wit
 .venv\Scripts\python.exe code/fetch_llm_papers.py --topics "PEFT" "Reasoning"
 ```
 
-Set `$env:S2_API_KEY` if available. On rate limits, lower `--batch-size` or raise `--request-delay`. Run with `--help` for other options.
+No API key is required. `$env:S2_API_KEY` is optional. The fetcher reuses the monthly cache and honors shared HTTP 429 cooldowns. On rate limits, lower `--batch-size` or raise `--request-delay`. Run with `--help` for other options.
 
 ## Topics
 
