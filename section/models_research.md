@@ -735,6 +735,7 @@ systematic, step-by-step comparative evaluation. [19 Mar 2024]
 - [Kolmogorov-Arnold Networks (KANs)📑](https://arxiv.org/abs/2404.19756): KANs use activation functions on connections instead of nodes like Multi-Layer Perceptrons (MLPs) do. Each weight in KANs is replaced by a learnable 1D spline function. KANs’ nodes simply sum incoming signals without applying any non-linearities. / [git](https://github.com/KindXiaoming/pykan) [30 Apr 2024] / [A Beginner-friendly Introduction to Kolmogorov Arnold Networks (KAN)](https://www.dailydoseofds.com/a-beginner-friendly-introduction-to-kolmogorov-arnold-networks-kan/): A Beginner-friendly Introduction to Kolmogorov Arnold Networks (KAN) [19 May 2024]
  ![**github stars**](https://img.shields.io/github/stars/KindXiaoming/pykan?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [KAN or MLP: A Fairer Comparison📑](https://arxiv.org/abs/2407.16674): In machine learning, computer vision, audio processing, natural language processing, and symbolic formula representation (except for symbolic formula representation tasks), MLP generally outperforms KAN. [23 Jul 2024]
+- [Latent Sparse Attention📑](https://arxiv.org/abs/2610.42147v1): Searches clusters of learned keys rather than scoring each key individually, reducing long-context attention costs. [Oct 2026]
 - [Less is More: Recursive Reasoning with Tiny Networks📑](https://arxiv.org/abs/2510.04871): Tiny neural networks can perform complex recursive reasoning efficiently, achieving strong results with minimal model size. [6 Oct 2025] / [git](https://github.com/SamsungSAILMontreal/TinyRecursiveModels) ![**github stars**](https://img.shields.io/github/stars/SamsungSAILMontreal/TinyRecursiveModels?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [Mixture-of-Depths📑](https://arxiv.org/abs/2404.02258): All tokens should not require the same effort to compute. The idea is to make token passage through a block optional. Each block selects the top-k tokens for processing, and the rest skip it. [2 Apr 2024]
 - [Mixture of experts models](https://mistral.ai/news/mixtral-of-experts/): Mixtral 8x7B: Sparse mixture of experts models (SMoE) [magnet](https://x.com/MistralAI/status/1706877320844509405?s=20) [Dec 2023]
@@ -814,7 +815,9 @@ generated webpages are considered better than the original reference webpages` [
 - [On the Slow Death of Scaling📑](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5877662): 💡Relying solely on scaling model size and data is becoming less effective, and AI progress now depends on exploring more nuanced, efficient approaches. [12 Dec 2025]
 - [Potemkin Understanding in Large Language Models📑](https://arxiv.org/abs/2506.21521): Examines benchmark success that masks incoherent concept representations rather than genuine understanding. [Jun 2025]
 - Recursive Self-Improvement: [The Last AI Built by Humans📑](https://arxiv.org/abs/2609.11873): Roadmap for AI that persistently rewrites its own code or strategies, not just single answers; [AIDE²📑](https://arxiv.org/abs/2609.26457) shows seven self-made agent-code improvements in eight days, but not unrestricted intelligence growth. [Sep 2026]
+- [Weight-Space Programming](https://rikiyat.github.io/blog/weight-space-programming/): Tests whether language models can interpret and edit neural network parameters directly. [Nov 2026]
 - [Testing theory of mind in large language models and humans](https://www.nature.com/articles/s41562-024-01882-z): Some large language models (LLMs) perform as well as, and in some cases better than, humans when presented with tasks designed to test the ability to track people’s mental states, known as “theory of mind.” [AI models can outperform humans in tests to identify mental states](https://www.technologyreview.com/2024/05/20/1092681/ai-models-can-outperform-humans-in-tests-to-identify-mental-states) [20 May 2024]
+- [VISTA: A Visual Harness for Reasoning in an Interactive World📑](https://arxiv.org/abs/2610.02200): Gives multimodal agents visual feedback for long-horizon tasks in interactive environments. [Oct 2026]
 - [Why is AI-generated language so hard to understand?📑](https://arxiv.org/abs/2610.29162): Links difficult generated prose to psycholinguistic features and optimization for information density. [Oct 2026]
 
 #### **Reasoning**
@@ -1022,20 +1025,25 @@ denses the reasoning process into minimal, abstract
 - [AI isn’t replacing radiologists](https://www.worksinprogress.news/p/why-ai-isnt-replacing-radiologists): Why AI diagnostic tools are transforming medicine slower than expected. [Feb 2026]
 - Anthropic's CEO, Dario Amodei, predicts AGI between 2026 and 2027. [Anthropic’s CEO talks scaling up AI and Google predicts floods](https://techcrunch.com/2024/11/13/this-week-in-ai-anthropics-ceo-talks-scaling-up-ai-and-google-predicts-floods/) [13 Nov 2024]
 - Artificial General Intelligence Society: a central hub for AGI research, publications, and conference details. [Resources](https://agi-society.org/resources/)
+- [Anthropic Form S-1/A](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm): Amended SEC registration statement describing the company's business, financials, and risk factors. [Nov 2026]
 - [Artificial General Intelligence: Concept, State of the Art, and Future Prospects📑](https://www.researchgate.net/publication/271390398_Artificial_General_Intelligence_Concept_State_of_the_Art_and_Future_Prospects) [Jan 2014]
 - [Claude Code is the Inflection Point](https://newsletter.semianalysis.com/p/claude-code-is-the-inflection-point): Analysis of AI-authored commits and software engineering workflow shifts. 4% of GitHub public commits are being authored by Claude Code. [Feb 2026]
 - [Creating Scalable AGI: the Open General Intelligence Framework📑](https://arxiv.org/abs/2411.15832): a new AI architecture designed to enhance flexibility and scalability by dynamically managing specialized AI modules. [24 Nov 2024]
 - [How Far Are We From AGI📑](https://arxiv.org/abs/2405.10313): A survey discussing AGI's goals, developmental trajectory, and alignment technologies, providing a roadmap for AGI realization. [16 May 2024]
 - [How People Are Really Using AI in 2026](https://hbr.org/2026/06/how-people-are-really-using-ai-in-2026): 12,637-use-case study: therapy remains #1; troubleshooting, technical software use, agentic operations, and vibe coding rise; warns about “thinkslop” and shadow AI at work. [Jun 2026]
+- [How to Be More Ambitious: A Tutorial for Humans with Models](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models): Uses examples of model-assisted work to encourage trying harder problems rather than only familiar tasks. [Oct 2026]
 - [Investigating Affective Use and Emotional Well-being on ChatGPT](https://www.media.mit.edu/publications/investigating-affective-use-and-emotional-well-being-on-chatgpt/): The MIT study found that higher ChatGPT usage correlated with increased loneliness, dependence, and lower socialization. [21 Mar 2025]
 - [Jacob Coxon’s Resignation Statement](https://x.com/hilbertspaess/status/2097476196791709843) - Public statement criticizing frontier labs’ pursuit of self-improving superintelligence. [Sep 2026]
 - [Key figures and their predicted AGI timelines](https://x.com/slow_developer/status/1858877008375152805):💡AGI might be emerging between 2025 to 2030. [19 Nov 2024]
 - [Levels of AGI for Operationalizing Progress on the Path to AGI📑](https://arxiv.org/abs/2311.02462): Provides a comprehensive discussion on AGI's progress and proposes metrics and benchmarks for assessing AGI systems. [4 Nov 2023]
 - [Linus Torvalds: 90% of AI marketing is hype](https://www.theregister.com/2024/10/29/linus_torvalds_ai_hype):💡AI is 90% marketing, 10% reality [29 Oct 2024]
 - Machine Intelligence Research Institute (MIRI): a leading organization in AGI safety and alignment, focusing on theoretical work to ensure safe AI development. [Intelligence.org](https://intelligence.org)
+- [METR Assessment of AI R&D Acceleration at Anthropic](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment): 💡Independently assesses how AI affected the pace of the company's internal research and development.[Nov 2026]
 - [One Small Step for Generative AI, One Giant Leap for AGI: A Complete Survey on ChatGPT in AIGC Era📑](https://arxiv.org/abs/2304.06488) [4 Apr 2023]
 - OpenAI's CEO, Sam Altman, predicts AGI could emerge by 2025. [Altman's 2025 AGI Prediction](https://blog.cubed.run/agi-by-2025-altmans-bold-prediction-on-ai-s-future-9f15b071762c) [9 Nov 2024]
 - [OpenAI: Planning for AGI and beyond](https://openai.com/index/planning-for-agi-and-beyond/) [24 Feb 2023]
+- [Perplexity and Intelligence](https://openai.com/index/perplexity-and-intelligence/): Proposes pretraining loss as a shared measure of model progress across developers. [Nov 2026]
+- [Riemann Hypothesis: Lean Proof Verification](https://math.mit.edu/~drew/grh/):💡Documents independent checks of Alpöge's Claude-assisted formal proof and its axiom dependencies. [Nov 2026]
 - [Shaping AI's Impact on Billions of Lives📑](https://arxiv.org/abs/2412.02730): a framework for assessing AI's potential effects and responsibilities, 18 milestones and 5 guiding principles for responsible AI [3 Dec 2024]
 - [Sparks of Artificial General Intelligence: Early experiments with GPT-4📑](https://arxiv.org/abs/2303.12712): [22 Mar 2023]
 - [The General Theory of General Intelligence: A Pragmatic Patternist Perspective📑](https://arxiv.org/abs/2103.15100): a patternist philosophy of mind, arguing for a formal theory of general intelligence based on patterns and complexity. [28 Mar 2021]
@@ -1176,6 +1184,7 @@ Reuse (MR), Divide and Conquer (DC), Self-Refinement (SR), Context Identificatio
 - [GPT-6 Astra, Sol, and Luna](https://platform.openai.com/docs/models) - OpenAI model-family reference for GPT-6 Astra, Sol, and Luna.
 - [GPT-6.1 Sol](https://openai.com/index/introducing-gpt-6-1-sol/): Balances coding, computer use, and professional work at lower frontier cost; 1.05M-token context, $2/$10 per million input/output tokens. [Sep 2026]
 - [GPT-6.1 Terra](https://developers.openai.com/api/docs/models/gpt-6.1-terra): Efficient visual reasoning and precise computer use at half Sol's price ($1/$5 per million input/output tokens); a separate model with the same limits. [Oct 2026]
+- [GPT-6.2 Astra and Sol](https://openai.com/index/introducing-gpt-6-2-astra-sol/): Pairs a frontier model for demanding tasks with a more efficient everyday model. [Nov 2026]
 
 #### **Product and Platform Releases**
 
@@ -1223,6 +1232,7 @@ Reuse (MR), Divide and Conquer (DC), Self-Refinement (SR), Context Identificatio
 - [Claude 3.7 Sonnet and Claude Code](https://www.anthropic.com/news/claude-3-7-sonnet): the first hybrid reasoning model. [Claude 3.7 Sonnet System Card](https://assets.anthropic.com/m/785e231869ea8b3b/original/claude-3-7-sonnet-system-card.pdf) [25 Feb 2025]
 - [Claude 4](https://www.anthropic.com/news/claude-4): Claude Opus 4 (72.5% on SWE-bench),  Claude Sonnet 4 (72.7% on SWE-bench). Extended Thinking Mode (Beta). Parallel Tool Use & Memory. Claude Code SDK. AI agents: code execution, MCP connector, Files API, and 1-hour prompt caching. [23 May 2025]
 - [Claude 4.5](https://www.anthropic.com/news/claude-sonnet-4-5): Major upgrades in autonomous coding, tool use, context handling, memory, and long-horizon reasoning; supports over 30 hours of continuous operation. [30 Sep 2025]
+- [Claude Fable 5.2 and Mythos 5.2](https://www.anthropic.com/claude-fable-and-mythos-5-2): Introduces models with improvements in coding, reasoning, and vision over their predecessors. [Nov 2026]
 - [Claude Opus 4.5](https://www.anthropic.com/news/claude-opus-4-5):  SWE-bench Verified (80.9%).  $5/$25 per million tokens [25 Nov 2025]
 - [Claude Opus 4.6](https://www.anthropic.com/news/claude-opus-4-6): Advanced reasoning and coding flagship model. [5 Feb 2026]
 - [Claude Sonnet 4.6](https://www.anthropic.com/news/claude-sonnet-4-6): Balanced performance and speed model. [17 Feb 2026]
@@ -1269,6 +1279,9 @@ Reuse (MR), Divide and Conquer (DC), Self-Refinement (SR), Context Identificatio
 - [Gemini 3.7 Flash](https://deepmind.google/models/gemini/flash/): Multimodal general-availability model for agentic coding, advanced reasoning, and knowledge work, with function calling, search, and computer use. [2026]
 - [Gemini 3.8 Flash](https://deepmind.google/models/gemini/flash/) - Fast multimodal model for agentic coding, reasoning, and knowledge work. [Sep 2026]
 - [Gemini 4 Argon](https://deepmind.google/models/model-cards/gemini-4-argon/): Multimodal reasoning model for long-context coding, science, and tool-using agents; its 1,048,576-token window is shared by input, thinking, and output; $2/$10 per million tokens through 30 Nov, then $4/$20. [Oct 2026]
+- [Gemini 4 Carbon](https://deepmind.google/models/model-cards/gemini-4-carbon/): Uses extended reasoning for complex, long-running coding and knowledge workflows. [Nov 2026]
+- [Gemini 4 Hydrogen](https://deepmind.google/models/model-cards/gemini-4-hydrogen/): Prioritizes fast execution for everyday coding, prototyping, and agent workflows. [Nov 2026]
+- [Gemini 4 Neon](https://deepmind.google/models/model-cards/gemini-4-neon/): Balances reasoning depth and speed for complex coding and frequent enterprise workflows. [Nov 2026]
 - [Gemini Omni](https://deepmind.google/models/gemini-omni/): Any-input generative media model starting with video. [May 2026]
 
 #### **Google Products, Tools, and Reference**
@@ -1433,6 +1446,8 @@ Reuse (MR), Divide and Conquer (DC), Self-Refinement (SR), Context Identificatio
 #### **Japanese and Korean-Language Materials**
 
 - [AI事業者ガイドライン](https://www.meti.go.jp/shingikai/mono_info_service/ai_shakai_jisso/) [Apr 2024]
+- [AI 데이터 분석가 ‘물어보새’ 등장 – RAG와 Text-To-SQL 활용](https://techblog.woowahan.com/18144/) [Jul 2024]
+- [AI 시대의 개발자를 꿈꾸는 학생 개발자에게](https://d2.naver.com/helloworld/1975819): Advises students to build judgment and retain responsibility for work delegated to AI. [Oct 2026]
 - [AWS で実現する安全な生成 AI アプリケーション – OWASP Top 10 for LLM Applications 2025 の活用例](https://aws.amazon.com/jp/blogs/news/secure-gen-ai-applications-on-aws-refer-to-owasp-top-10-for-llm-applications/) [31 Jan 2025]
 - [Azure OpenAI Service で始める ChatGPT/LLM システム構築入門](https://github.com/shohei1029/book-azureopenai-sample): サンプルプログラム [Aug 2023]
  ![**github stars**](https://img.shields.io/github/stars/shohei1029/book-azureopenai-sample?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
@@ -1441,39 +1456,40 @@ Reuse (MR), Divide and Conquer (DC), Self-Refinement (SR), Context Identificatio
  ![**github stars**](https://img.shields.io/github/stars/Azure-Samples/jp-azureopenai-samples?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [ChatGPTやCopilotなど各種生成AI用の日本語の Prompt のサンプル](https://github.com/dahatake/GenerativeAI-Prompt-Sample-Japanese) [Apr 2023]
 - [GPT-4 登場以降に出てきた ChatGPT/LLM に関する論文や技術の振り返り](https://blog.brainpad.co.jp/entry/2023/06/05/153034): Review of ChatGPT/LLM papers and technologies that have emerged since the advent of GPT-4 [Jun 2023]
+- [Harness를 이용해 LLM 애플리케이션 평가 자동화하기](https://techblog.lycorp.co.jp/ko/automating-llm-application-evaluation-with-harness) [16 Nov 2024]
+- [HyperCLOVA X SEED🤗](https://huggingface.co/collections/naver-hyperclovax): Lightweight open-source lineup with a strong focus on Korean language [23 Apr 2025]
 - [Japanese startup Orange uses Anthropic's Claude to translate manga into English](https://www.technologyreview.com/2024/12/02/1107562/this-manga-publisher-is-using-anthropics-ai-to-translate-japanese-comics-into-english/): [02 Dec 2024]
-- [LLM の学習・推論の効率化・高速化に関する技術調査](https://blog.brainpad.co.jp/entry/2023/09/28/170010): Technical survey on improving the efficiency and speed of LLM learning and inference [Sep 2023]
+- [Kanana](https://github.com/kakao/kanana): Kanana, a series of bilingual language models (developed by Kakao) [26 Feb 2025]
+- [LangChain 한국어 튜토리얼](https://github.com/teddylee777/langchain-kr) [Feb 2024]
+ ![**github stars**](https://img.shields.io/github/stars/teddylee777/langchain-kr?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
+- [LLMにまつわる"評価"を整理する](https://zenn.dev/seya/articles/dd0010601b3136) [06 Jun 2024]
 - [LLM の出力制御や新モデルについて](https://blog.brainpad.co.jp/entry/2023/09/08/155352): About LLM output control and new models [Sep 2023]
+- [LLM の学習・推論の効率化・高速化に関する技術調査](https://blog.brainpad.co.jp/entry/2023/09/28/170010): Technical survey on improving the efficiency and speed of LLM learning and inference [Sep 2023]
 - [LLM の推論を効率化する量子化技術調査](https://blog.brainpad.co.jp/entry/2023/09/01/153003): Survey of quantization techniques to improve efficiency of LLM reasoning [Sep 2023]
 - [LLM を制御するには何をするべきか？](https://blog.brainpad.co.jp/entry/2023/06/08/161643): How to control LLM [Jun 2023]
 - [LLM 研究プロジェクト](https://blog.brainpad.co.jp/entry/2023/07/27/153006): ブログ記事一覧 [27 Jul 2023]
-- [LLMにまつわる"評価"を整理する](https://zenn.dev/seya/articles/dd0010601b3136) [06 Jun 2024]
+- [LLM, 더 저렴하게, 더 빠르게, 더 똑똑하게](https://tech.kakao.com/posts/633) [09 Sep 2024]
+- [LLM 앱의 제작에서 테스트와 배포까지, LLMOps 구축 사례 소개](https://techblog.lycorp.co.jp/ko/building-llmops-for-creating-testing-deploying-of-llm-apps) [14 Feb 2025]
+- [Machine Learning Study 혼자 해보기](https://github.com/teddylee777/machine-learning) [Sep 2018]
+ ![**github stars**](https://img.shields.io/github/stars/teddylee777/machine-learning?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [Matsuo Lab](https://weblab.t.u-tokyo.ac.jp/en/): 人工知能・深層学習を学ぶためのロードマップ [人工知能・深層学習を学ぶためのロードマップ](https://weblab.t.u-tokyo.ac.jp/人工知能・深層学習を学ぶためのロードマップ/) / [🗄️](../files/archive/Matsuo_Lab_LLM_2023_Slide_pdf.7z) [Dec 2023]
 - [Matsuo Lab: LLM 2025](https://x.gd/8Pnpk) - Japanese-language LLM learning resource collection. [2025]
 - [New Era of Computing - ChatGPT がもたらした新時代](https://speakerdeck.com/dahatake/new-era-of-computing-chatgpt-gamotarasitaxin-shi-dai-3836814a-133a-4879-91e4-1c036b194718) [May 2023]
 - [rinna🤗](https://huggingface.co/rinna): rinna の 36 億パラメータの日本語 GPT 言語モデル: 3.6 billion parameter Japanese GPT language model [17 May 2023]
 - [rinna: bilingual-gpt-neox-4b🤗](https://huggingface.co/rinna/bilingual-gpt-neox-4b): 日英バイリンガル大規模言語モデル [17 May 2023]
-- [ブレインパッド社員が投稿した Qiita 記事まとめ](https://blog.brainpad.co.jp/entry/2023/07/27/153055): ブレインパッド社員が投稿した Qiita 記事まとめ [Jul 2023]
 - [コード生成を伴う LLM エージェント](https://speakerdeck.com/smiyawaki0820)  [18 Jul 2024]
-- [生成 AI のマルチモーダルモデルでできること](https://blog.brainpad.co.jp/entry/2023/06/06/160003): What can be done with multimodal models of generative AI [2. 生成 AI のマルチモーダリティに関する技術調査](https://blog.brainpad.co.jp/entry/2023/10/18/153000) [Jun 2023]
-- [生成 AI・LLM のツール拡張に関する論文の動向調査](https://blog.brainpad.co.jp/entry/2023/09/22/150341): Survey of trends in papers on tool extensions for generative AI and LLM [Sep 2023]
+- [ブレインパッド社員が投稿した Qiita 記事まとめ](https://blog.brainpad.co.jp/entry/2023/07/27/153055): ブレインパッド社員が投稿した Qiita 記事まとめ [Jul 2023]
 - [大規模言語モデルで変わる ML システム開発](https://speakerdeck.com/hirosatogamo/da-gui-mo-yan-yu-moderudebian-warumlsisutemukai-fa): ML system development that changes with large-scale language models [Mar 2023]
 - [日本語LLMまとめ - Overview of Japanese LLMs](https://github.com/llm-jp/awesome-japanese-llm): 一般公開されている日本語LLM（日本語を中心に学習されたLLM）および日本語LLM評価ベンチマークに関する情報をまとめ [Jul 2023]
  ![**github stars**](https://img.shields.io/github/stars/llm-jp/awesome-japanese-llm?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [法律:生成 AI の利用ガイドライン](https://storialaw.jp/blog/9414): Legal: Guidelines for the Use of Generative AI
-- [AI 데이터 분석가 ‘물어보새’ 등장 – RAG와 Text-To-SQL 활용](https://techblog.woowahan.com/18144/) [Jul 2024]
-- [Harness를 이용해 LLM 애플리케이션 평가 자동화하기](https://techblog.lycorp.co.jp/ko/automating-llm-application-evaluation-with-harness) [16 Nov 2024]
-- [HyperCLOVA X SEED🤗](https://huggingface.co/collections/naver-hyperclovax): Lightweight open-source lineup with a strong focus on Korean language [23 Apr 2025]
-- [Kanana](https://github.com/kakao/kanana): Kanana, a series of bilingual language models (developed by Kakao) [26 Feb 2025]
-- [LangChain 한국어 튜토리얼](https://github.com/teddylee777/langchain-kr) [Feb 2024]
- ![**github stars**](https://img.shields.io/github/stars/teddylee777/langchain-kr?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
-- [LLM, 더 저렴하게, 더 빠르게, 더 똑똑하게](https://tech.kakao.com/posts/633) [09 Sep 2024]
-- [LLM 앱의 제작에서 테스트와 배포까지, LLMOps 구축 사례 소개](https://techblog.lycorp.co.jp/ko/building-llmops-for-creating-testing-deploying-of-llm-apps) [14 Feb 2025]
-- [Machine Learning Study 혼자 해보기](https://github.com/teddylee777/machine-learning) [Sep 2018]
- ![**github stars**](https://img.shields.io/github/stars/teddylee777/machine-learning?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
+- [生成 AI・LLM のツール拡張に関する論文の動向調査](https://blog.brainpad.co.jp/entry/2023/09/22/150341): Survey of trends in papers on tool extensions for generative AI and LLM [Sep 2023]
+- [生成 AI のマルチモーダルモデルでできること](https://blog.brainpad.co.jp/entry/2023/06/06/160003): What can be done with multimodal models of generative AI [2. 生成 AI のマルチモーダリティに関する技術調査](https://blog.brainpad.co.jp/entry/2023/10/18/153000) [Jun 2023]
 - [모두를 위한 LLM 애플리케이션 개발 환경 구축 사례](https://techblog.lycorp.co.jp/ko/building-a-development-environment-for-llm-apps-for-everyone)  [7 Feb 2025]
 - [문의 대응을 효율화하기 위한 RAG 기반 봇 도입하기](https://techblog.lycorp.co.jp/ko/rag-based-bot-for-streamlining-inquiry-responses) [23 May 2025]
 - [생성형 AI 서비스: 게이트웨이로 쉽게 시작하기](https://techblog.woowahan.com/19915/) [07 Nov 2024]
+- [우아한형제들의 AI 거버넌스, 플랫폼에 담다](https://techblog.woowahan.com/27890/): Describes extending a model gateway to govern agents and their tool calls. [Nov 2026]
+- [팀이 신뢰할 수 있는 AI 분석 환경 만들기: 추천팀의 컨텍스트 설계](https://tech.kakao.com/posts/844): Explains how the recommendation team structures context for trustworthy agent-assisted metrics analysis. [Oct 2026]
 
 #### **General Learning and Supplementary Materials**
 

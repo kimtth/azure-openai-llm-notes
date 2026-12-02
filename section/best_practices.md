@@ -78,6 +78,7 @@
 - [Discuss-RAG📑](https://arxiv.org/abs/2504.21252): Agent-Led Discussions for Better RAG in Medical QA [30 Apr 2025]
 - [Dense Passage Retrieval for Open-Domain Question Answering📑](https://arxiv.org/abs/2004.04906):🏆Introduces the dual-encoder dense retriever that learns query and passage embeddings, establishing a core retrieval pattern for modern RAG systems. / [git](https://github.com/facebookresearch/DPR) [10 Apr 2020]
  ![**github stars**](https://img.shields.io/github/stars/facebookresearch/DPR?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
+- [e-means: Outperforming k-means📑](https://arxiv.org/abs/2611.09501): Uses mini-batch exponential moving averages to cluster embeddings faster than Lloyd's algorithm in experiments. [Nov 2026]
 - [FreshLLMs📑](https://arxiv.org/abs/2310.03214): Fresh Prompt, Google search first, then use results in prompt. Our experiments show that FreshPrompt outperforms both competing search engine-augmented prompting methods such as Self-Ask (Press et al., 2022) as well as commercial systems such as Perplexity.AI. / [git](https://github.com/freshllms/freshqa) [5 Oct 2023] ![**github stars**](https://img.shields.io/github/stars/freshllms/freshqa?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [Graph Retrieval-Augmented Generation: A Survey📑](https://arxiv.org/abs/2408.08921) [15 Aug 2024]
 - [From Local to Global: GraphRAG📑💡](https://arxiv.org/abs/2404.16130): Entity graph + community summaries to scale QFS over large corpora. [Apr 2024]
@@ -88,6 +89,7 @@
  ![**github stars**](https://img.shields.io/github/stars/DaoD/INTERS?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [Is Grep All You Need?📑](https://arxiv.org/abs/2605.15184): Agent harness study comparing grep and vector retrieval. [May 2026]
 - [Medical RAG Benchmark (MIRAGE)📑💡](https://arxiv.org/abs/2402.13178): MedRAG toolkit; RAG improves LLM accuracy up to 18% with mixed corpora/retrievers. [Feb 2024]
+- [MeMo: Memory as a Model📑](https://arxiv.org/abs/2605.15156): Adds domain knowledge through a separate trained component while leaving the base model unchanged. [May 2026]
 - [OP-RAG: Order-preserve RAG📑](https://arxiv.org/abs/2409.01666): Unlike traditional RAG, which sorts retrieved chunks by relevance, we keep them in their original order from the text.  [3 Sep 2024]
 - [PlanRAG📑](https://arxiv.org/abs/2406.12430): Decision Making. Decision QA benchmark, DQA. Plan -> Retrieve -> Make a decision (PlanRAG) / [git](https://github.com/myeon9h/PlanRAG) [18 Jun 2024]
  ![**github stars**](https://img.shields.io/github/stars/myeon9h/PlanRAG?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
@@ -194,6 +196,7 @@
 - [A Practical Guide to Building AI Agents](https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf): 💡OpenAI. [11 Mar 2025]
 - [Agent Factory: The new era of agentic AI—common use cases and design patterns](https://azure.microsoft.com/en-us/blog/agent-factory-the-new-era-of-agentic-ai-common-use-cases-and-design-patterns/):💡Tool use, Reflection, Planning,  Multi-agent, ReAct (Reason + Act) Patterns [13 Aug 2025]
 - [Agentic AI Architecture Framework for Enterprises ](https://www.infoq.com/articles/agentic-ai-architecture-framework/):💡Tier 1: Foundation: Establishing Controlled Intelligence, Tier 2: Workflow, Tier 3: Autonomous (experimental) [11 Jul 2025]
+- [Agentic AI Architecture: InfoQ Article Series](https://www.infoq.com/articles/agentic-ai-architecture-article-series/): Collects practitioner perspectives on designing and operating software systems with AI agents. [Oct 2026]
 - [Agentic Design Patterns](https://github.com/sarwarbeing-ai/Agentic_Design_Patterns): Jupyter notebook hands-on guide to building agents. [Sep 2025] ![**github stars**](https://img.shields.io/github/stars/sarwarbeing-ai/Agentic_Design_Patterns?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [Agentic Architectures for Retrieval-intensive Applications](https://weaviate.io/ebooks/agentic-architectures): Published by Weviate [Mar 2025]
 - [Agentic Design Patterns](https://docs.google.com/document/d/1rsaK53T3Lg5KoGwvf8ukOUvbELRtH-V0LnOIFDxBryE/edit?tab=t.0#heading=h.pxcur8v2qagu): Google Docs. A Hands-On Guide to Building Intelligent Systems. [🗄️](../files/archive/Agentic_Design_Patterns.docx) [May 2025]
@@ -222,6 +225,7 @@
 - [Taxonomy of failure modes in AI agents ](https://www.microsoft.com/en-us/security/blog/2025/04/24/new-whitepaper-outlines-the-taxonomy-of-failure-modes-in-ai-agents): Microsoft AI Red Team (AIRT) has categorized identified failure modes into two types: novel and existing, under the pillars of safety and security. [24 Apr 2025]
 - [The Different Ochestration Frameworks](https://newsletter.theaiedge.io/p/implementing-a-language-agent-tree):💡Orchestration frameworks for LLM applications: Micro-orchestration / Macro-orchestration / Agentic Design Frameworks / Optimizer frameworks [11 Oct 2024]
 - [The Last Mile Problem: Why Your AI Models Stumble Before the Finish Line](https://solutionsreview.com/data-management/the-last-mile-problem-why-your-ai-models-stumble-before-the-finish-line/): According to Gartner, by 2025, at least 30 percent of GenAI projects will be abandoned after the POC stage. [25 Oct 2024]
+- [The No AI Slop Manifesto](https://gist.github.com/dexhorthy/4cc96f01be5b1208519e75dad250a948): Advocates human accountability and review for work produced with AI.
 - [When One AI Agent Isn't Enough - Building Multi-Agent Systems](https://diamantai.substack.com/p/when-one-ai-agent-isnt-enough-building): When Multi-Agent Systems Make Sense: Complex subtasks, diverse expertise, parallel speed, easy scaling, and multi-entity problems. [Jul 14]
 - [Workflow Redesign](https://www.uxtigers.com/post/workflow-redesign): Argues redesigned workflows outperform isolated task acceleration. [Apr 2026]
 - [Zero to One: Learning Agentic Patterns](https://www.philschmid.de/agentic-pattern):💡Structured `workflows` follow fixed paths, while `agentic patterns` allow autonomous, dynamic decision-making. Sample code using Gemini. [5 May 2025]
@@ -414,6 +418,7 @@
 - [Red Teaming](https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/red-teaming): Microsoft guidance for conducting systematic, interdisciplinary adversarial testing of generative-AI systems.
 - [The Foundation Model Transparency Index📑](https://arxiv.org/abs/2310.12941): Assesses the transparency of foundation-model developers across their models, data, and governance practices. [19 Oct 2023]
 - [Uber Architectural Decision Records](https://github.com/uber/ADR): Lightweight ADR (Agentic AI Detection and Response) template and guidance for documenting significant technical decisions, trade-offs, and consequences. ![**github stars**](https://img.shields.io/github/stars/uber/ADR?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
+- [Uber's Secure AI Framework](https://www.infoq.com/news/2026/11/uber-secure-ai-framework/): Covers lifecycle governance and policy checks for agent actions at runtime. [Nov 2026]
 
 ### **Proposals & Glossary**
 
