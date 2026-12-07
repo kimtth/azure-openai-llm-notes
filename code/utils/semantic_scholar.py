@@ -169,7 +169,10 @@ class SemanticScholarSession(requests.Session):
                     )
 
                 if response.status_code == 429:
-                    cooldown = max(min(120.0 * 2 ** min(failures, 3), 900.0),
+                    # Keyed requests get a dedicated 1 RPS quota, so their sporadic 429s clear
+                    # quickly; the unauthenticated pool needs a much longer cooldown.
+                    base, cap = (2.0, 60.0) if "x-api-key" in self.headers else (120.0, 900.0)
+                    cooldown = max(min(base * 2 ** min(failures, 5), cap),
                                    self._retry_after(response.headers.get("Retry-After")))
                     connection.execute(
                         "UPDATE pacing SET next_request = ?, failures = ? WHERE id = 1",

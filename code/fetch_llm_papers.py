@@ -731,7 +731,7 @@ class SemanticScholarFetcher:
                         backoff = max(backoff, float(retry_after))
                     except ValueError:
                         pass
-                elif response.status_code == 429:
+                elif response.status_code == 429 and "x-api-key" not in self.session.headers:
                     backoff = max(backoff, 120.0)
                     self._defer_after_rate_limit(backoff)
 
@@ -780,7 +780,7 @@ class SemanticScholarFetcher:
                         backoff = max(backoff, float(retry_after))
                     except ValueError:
                         pass
-                elif response.status_code == 429:
+                elif response.status_code == 429 and "x-api-key" not in self.session.headers:
                     backoff = max(backoff, 120.0)
                     self._defer_after_rate_limit(backoff)
 

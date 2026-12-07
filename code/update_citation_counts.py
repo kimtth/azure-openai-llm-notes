@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import datetime
+import os
 import re
 import sys
 from pathlib import Path
@@ -155,7 +156,7 @@ def update_ranked_sections(
             [identifier for entries in sources.values() for identifier, _ in entries]
         ))
         fetcher = SemanticScholarFetcher(
-            user_agent="awesome-azure-openai-llm/1.0", api_key=None,
+            user_agent="awesome-azure-openai-llm/1.0", api_key=os.environ.get("S2_API_KEY"),
             timeout=timeout, max_retries=max_retries, backoff=max(1.0, sleep_s),
             request_delay=max(1.0, sleep_s), jitter=0,
             cache_dir=get_repo_root(__file__) / ".cache" / "semantic-scholar",

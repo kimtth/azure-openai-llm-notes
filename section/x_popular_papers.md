@@ -1,18 +1,18 @@
 # Popular Papers on Foundational LLMs, RAG & AI Agents (Computer Science)
 
-*Generated: 2026-10-27 01:23:11*
+*Generated: 2026-12-07 05:31:19*
 *Source: Semantic Scholar batch API refresh of existing paper IDs*
 *Filtered for Computer Science papers only*
 *Includes foundational LLM papers resolved by stable arXiv IDs.*
 
 ## Foundational LLMs & Transformers
 
-*Retrieved: 2026-10-27 01:23:11*
+*Retrieved: 2026-12-07 05:31:19*
 
 ### 1. Attention is All you Need
 
 **Authors:** Ashish Vaswani, Noam Shazeer, N. Parmar, et al.  
-**Year:** 2017 | **Citations:** 198,575 | **Venue:** Neural Information Processing Systems  
+**Year:** 2017 | **Citations:** 207,695 | **Venue:** Neural Information Processing Systems  
 **Year Month:** [Jun 2017]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/204e3073870fae3d05bcbc2f6a8e263d9b72e776](https://www.semanticscholar.org/paper/204e3073870fae3d05bcbc2f6a8e263d9b72e776)  
@@ -25,7 +25,7 @@
 ### 2. BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding
 
 **Authors:** J. Devlin, Ming-Wei Chang, Kenton Lee, et al.  
-**Year:** 2019 | **Citations:** 123,375 | **Venue:** North American Chapter of the Association for Computational Linguistics  
+**Year:** 2019 | **Citations:** 127,457 | **Venue:** North American Chapter of the Association for Computational Linguistics  
 **Year Month:** [Oct 2018]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/df2b0e26d0599ce3e70df8a9da02e51594e0e992](https://www.semanticscholar.org/paper/df2b0e26d0599ce3e70df8a9da02e51594e0e992)  
@@ -38,7 +38,7 @@
 ### 3. Language Models are Few-Shot Learners
 
 **Authors:** Tom B. Brown, Benjamin Mann, Nick Ryder, et al.  
-**Year:** 2020 | **Citations:** 65,197 | **Venue:** Neural Information Processing Systems  
+**Year:** 2020 | **Citations:** 67,962 | **Venue:** Neural Information Processing Systems  
 **Year Month:** [May 2020]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/90abbc2cf38462b954ae1b772fac9532e2ccd8b0](https://www.semanticscholar.org/paper/90abbc2cf38462b954ae1b772fac9532e2ccd8b0)  
@@ -51,7 +51,7 @@
 ### 4. Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer
 
 **Authors:** Colin A. Raffel, Noam Shazeer, Adam Roberts, et al.  
-**Year:** 2019 | **Citations:** 27,922 | **Venue:** Journal of machine learning research  
+**Year:** 2019 | **Citations:** 28,811 | **Venue:** Journal of machine learning research  
 **Year Month:** [Oct 2019]  
 **Fields:** Mathematics, Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/6c4b76232bb72897685d19b3d264c6ee3005bc2b](https://www.semanticscholar.org/paper/6c4b76232bb72897685d19b3d264c6ee3005bc2b)  
@@ -64,7 +64,7 @@
 ### 5. Training language models to follow instructions with human feedback
 
 **Authors:** Long Ouyang, Jeff Wu, Xu Jiang, et al.  
-**Year:** 2022 | **Citations:** 25,305 | **Venue:** Neural Information Processing Systems  
+**Year:** 2022 | **Citations:** 26,618 | **Venue:** Neural Information Processing Systems  
 **Year Month:** [Mar 2022]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/d766bffc357127e0dc86dd69561d5aeb520d6f4c](https://www.semanticscholar.org/paper/d766bffc357127e0dc86dd69561d5aeb520d6f4c)  
@@ -77,7 +77,7 @@
 ### 6. LLaMA: Open and Efficient Foundation Language Models
 
 **Authors:** Hugo Touvron, Thibaut Lavril, Gautier Izacard, et al.  
-**Year:** 2023 | **Citations:** 22,198 | **Venue:** arXiv.org  
+**Year:** 2023 | **Citations:** 23,023 | **Venue:** arXiv.org  
 **Year Month:** [Feb 2023]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/57e849d0de13ed5f91d086936296721d4ff75a75](https://www.semanticscholar.org/paper/57e849d0de13ed5f91d086936296721d4ff75a75)  
@@ -90,7 +90,7 @@
 ### 7. Llama 2: Open Foundation and Fine-Tuned Chat Models
 
 **Authors:** Hugo Touvron, Louis Martin, Kevin R. Stone, et al.  
-**Year:** 2023 | **Citations:** 18,740 | **Venue:** arXiv.org  
+**Year:** 2023 | **Citations:** 19,360 | **Venue:** arXiv.org  
 **Year Month:** [Jul 2023]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/104b0bb1da562d53cbda87aec79ef6a2827d191a](https://www.semanticscholar.org/paper/104b0bb1da562d53cbda87aec79ef6a2827d191a)  
@@ -103,12 +103,12 @@
 
 ## RAG (Retrieval-Augmented Generation)
 
-*Retrieved: 2026-10-27 01:23:11*
+*Retrieved: 2026-12-07 05:31:19*
 
 ### 1. Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks
 
 **Authors:** Patrick Lewis, Ethan Perez, Aleksandra Piktus, et al.  
-**Year:** 2020 | **Citations:** 20,054 | **Venue:** Neural Information Processing Systems  
+**Year:** 2020 | **Citations:** 22,456 | **Venue:** Neural Information Processing Systems  
 **Year Month:** [May 2020]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/659bf9ce7175e1ec266ff54359e2bd76e0b7ff31](https://www.semanticscholar.org/paper/659bf9ce7175e1ec266ff54359e2bd76e0b7ff31)  
@@ -121,7 +121,7 @@
 ### 2. Retrieval-Augmented Generation for Large Language Models: A Survey
 
 **Authors:** Yun-Fan Gao, Yun Xiong, Xin-Yu Gao, et al.  
-**Year:** 2023 | **Citations:** 4,356 | **Venue:** arXiv.org  
+**Year:** 2023 | **Citations:** 4,751 | **Venue:** arXiv.org  
 **Year Month:** [Dec 2023]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/46f9f7b8f88f72e12cbdb21e3311f995eb6e65c5](https://www.semanticscholar.org/paper/46f9f7b8f88f72e12cbdb21e3311f995eb6e65c5)  
@@ -134,7 +134,7 @@
 ### 3. A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions
 
 **Authors:** Lei Huang, Weijiang Yu, Wei-Tao Ma, et al.  
-**Year:** 2023 | **Citations:** 4,093 | **Venue:** ACM Trans. Inf. Syst.  
+**Year:** 2023 | **Citations:** 4,564 | **Venue:** ACM Trans. Inf. Syst.  
 **Year Month:** [Nov 2023]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/1e909e2a8cdacdcdff125ebcc566f37cb869a1c8](https://www.semanticscholar.org/paper/1e909e2a8cdacdcdff125ebcc566f37cb869a1c8)  
@@ -147,7 +147,7 @@
 ### 4. REALM: Retrieval-Augmented Language Model Pre-Training
 
 **Authors:** Kelvin Guu, Kenton Lee, Zora Tung, et al.  
-**Year:** 2020 | **Citations:** 3,555 | **Venue:** International Conference on Machine Learning  
+**Year:** 2020 | **Citations:** 3,760 | **Venue:** International Conference on Machine Learning  
 **Year Month:** [Feb 2020]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/832fff14d2ed50eb7969c4c4b976c35776548f56](https://www.semanticscholar.org/paper/832fff14d2ed50eb7969c4c4b976c35776548f56)  
@@ -160,7 +160,7 @@
 ### 5. Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection
 
 **Authors:** Akari Asai, Zeqiu Wu, Yizhong Wang, et al.  
-**Year:** 2023 | **Citations:** 2,937 | **Venue:** International Conference on Learning Representations  
+**Year:** 2023 | **Citations:** 3,356 | **Venue:** International Conference on Learning Representations  
 **Year Month:** [Oct 2023]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/ddbd8fe782ac98e9c64dd98710687a962195dd9b](https://www.semanticscholar.org/paper/ddbd8fe782ac98e9c64dd98710687a962195dd9b)  
@@ -173,7 +173,7 @@
 ### 6. From Local to Global: A Graph RAG Approach to Query-Focused Summarization
 
 **Authors:** Darren Edge, Ha Trinh, Newman Cheng, et al.  
-**Year:** 2024 | **Citations:** 2,429 | **Venue:** arXiv.org  
+**Year:** 2024 | **Citations:** 2,777 | **Venue:** arXiv.org  
 **Year Month:** [Apr 2024]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/c1799bf28d1ae93e1631be5b59196ee1e568f538](https://www.semanticscholar.org/paper/c1799bf28d1ae93e1631be5b59196ee1e568f538)  
@@ -183,23 +183,10 @@
 
 ---
 
-### 7. FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation
-
-**Authors:** Sewon Min, Kalpesh Krishna, Xinxi Lyu, et al.  
-**Year:** 2023 | **Citations:** 1,901 | **Venue:** Conference on Empirical Methods in Natural Language Processing  
-**Year Month:** [May 2023]  
-**Fields:** Computer Science  
-**URL:** [https://www.semanticscholar.org/paper/bd5deadc58ee45b5e004378ba1d54a96bc947b4a](https://www.semanticscholar.org/paper/bd5deadc58ee45b5e004378ba1d54a96bc947b4a)  
-**arXiv:** [https://arxiv.org/abs/2305.14251](https://arxiv.org/abs/2305.14251)  
-
-**Abstract:** Evaluating the factuality of long-form text generated by large language models (LMs) is non-trivial because (1) generations often contain a mixture of supported and unsupported pieces of information, making binary judgments of quality inadequate, and (2) human evaluation is time-consuming and costly. In this paper, we introduce FACTSCORE, a new evaluation that breaks a generation into a series of atomic facts and computes the percentage of atomic facts supported by a reliable knowledge source. We conduct an extensive human evaluation to obtain FACTSCOREs of people biographies generated by several state-of-the-art commercial LMs -- InstructGPT, ChatGPT, and the retrieval-augmented PerplexityAI -- and report new analysis demonstrating the need for such a fine-grained score (e.g., ChatGPT only achieves 58%). Since human evaluation is costly, we also introduce an automated model that estimates FACTSCORE using retrieval and a strong language model, with less than a 2% error rate. Finally, we use this automated metric to evaluate 6,500 generations from a new set of 13 recent LMs that would have cost $26K if evaluated by humans, with various findings: GPT-4 and ChatGPT are more factual than public models, and Vicuna and Alpaca are some of the best public models. FACTSCORE is available for public use via `pip install factscore`.
-
----
-
-### 8. SGLang: Efficient Execution of Structured Language Model Programs
+### 7. SGLang: Efficient Execution of Structured Language Model Programs
 
 **Authors:** Lian-Min Zheng, Liangsheng Yin, Zhiqiang Xie, et al.  
-**Year:** 2023 | **Citations:** 1,723 | **Venue:** Neural Information Processing Systems  
+**Year:** 2023 | **Citations:** 2,138 | **Venue:** Neural Information Processing Systems  
 **Year Month:** [Dec 2023]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/eb95c327260725498404eb43ec370d419b8d92c7](https://www.semanticscholar.org/paper/eb95c327260725498404eb43ec370d419b8d92c7)  
@@ -209,10 +196,23 @@
 
 ---
 
+### 8. FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation
+
+**Authors:** Sewon Min, Kalpesh Krishna, Xinxi Lyu, et al.  
+**Year:** 2023 | **Citations:** 2,133 | **Venue:** Conference on Empirical Methods in Natural Language Processing  
+**Year Month:** [May 2023]  
+**Fields:** Computer Science  
+**URL:** [https://www.semanticscholar.org/paper/bd5deadc58ee45b5e004378ba1d54a96bc947b4a](https://www.semanticscholar.org/paper/bd5deadc58ee45b5e004378ba1d54a96bc947b4a)  
+**arXiv:** [https://arxiv.org/abs/2305.14251](https://arxiv.org/abs/2305.14251)  
+
+**Abstract:** Evaluating the factuality of long-form text generated by large language models (LMs) is non-trivial because (1) generations often contain a mixture of supported and unsupported pieces of information, making binary judgments of quality inadequate, and (2) human evaluation is time-consuming and costly. In this paper, we introduce FACTSCORE, a new evaluation that breaks a generation into a series of atomic facts and computes the percentage of atomic facts supported by a reliable knowledge source. We conduct an extensive human evaluation to obtain FACTSCOREs of people biographies generated by several state-of-the-art commercial LMs -- InstructGPT, ChatGPT, and the retrieval-augmented PerplexityAI -- and report new analysis demonstrating the need for such a fine-grained score (e.g., ChatGPT only achieves 58%). Since human evaluation is costly, we also introduce an automated model that estimates FACTSCORE using retrieval and a strong language model, with less than a 2% error rate. Finally, we use this automated metric to evaluate 6,500 generations from a new set of 13 recent LMs that would have cost $26K if evaluated by humans, with various findings: GPT-4 and ChatGPT are more factual than public models, and Vicuna and Alpaca are some of the best public models. FACTSCORE is available for public use via `pip install factscore`.
+
+---
+
 ### 9. Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning
 
 **Authors:** Bowen Jin, Hansi Zeng, Zhenrui Yue, et al.  
-**Year:** 2025 | **Citations:** 1,696 | **Venue:** arXiv.org  
+**Year:** 2025 | **Citations:** 1,901 | **Venue:** arXiv.org  
 **Year Month:** [Mar 2025]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/1fcaafeb72142fe3d1a5d698a072d69778d244b0](https://www.semanticscholar.org/paper/1fcaafeb72142fe3d1a5d698a072d69778d244b0)  
@@ -225,7 +225,7 @@
 ### 10. Few-shot Learning with Retrieval Augmented Language Models
 
 **Authors:** Gautier Izacard, Patrick Lewis, M. Lomeli, et al.  
-**Year:** 2022 | **Citations:** 1,453 | **Venue:** Journal of machine learning research  
+**Year:** 2022 | **Citations:** 1,534 | **Venue:** Journal of machine learning research  
 **Year Month:** [Aug 2022]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/916be31cbf847faa65cad0549e153f0c25b9f424](https://www.semanticscholar.org/paper/916be31cbf847faa65cad0549e153f0c25b9f424)  
@@ -238,7 +238,7 @@
 ### 11. RAGAs: Automated Evaluation of Retrieval Augmented Generation
 
 **Authors:** Shahul Es, J. James, Luis Espinosa-Anke, et al.  
-**Year:** 2023 | **Citations:** 1,245 | **Venue:** Conference of the European Chapter of the Association for Computational Linguistics  
+**Year:** 2023 | **Citations:** 1,533 | **Venue:** Conference of the European Chapter of the Association for Computational Linguistics  
 **Year Month:** [Sep 2023]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/f5e9e5bbe22f0263be1f1ce88c66978a2b927772](https://www.semanticscholar.org/paper/f5e9e5bbe22f0263be1f1ce88c66978a2b927772)  
@@ -251,7 +251,7 @@
 ### 12. A Survey on RAG Meeting LLMs: Towards Retrieval-Augmented Large Language Models
 
 **Authors:** Wenqi Fan, Yujuan Ding, Liang-bo Ning, et al.  
-**Year:** 2024 | **Citations:** 1,229 | **Venue:** Knowledge Discovery and Data Mining  
+**Year:** 2024 | **Citations:** 1,333 | **Venue:** Knowledge Discovery and Data Mining  
 **Year Month:** [May 2024]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/eb9c4a07a336e8deefe7b399c550d3af0241238e](https://www.semanticscholar.org/paper/eb9c4a07a336e8deefe7b399c550d3af0241238e)  
@@ -261,36 +261,10 @@
 
 ---
 
-### 13. In-Context Retrieval-Augmented Language Models
-
-**Authors:** Ori Ram, Yoav Levine, Itay Dalmedigos, et al.  
-**Year:** 2023 | **Citations:** 1,180 | **Venue:** Transactions of the Association for Computational Linguistics  
-**Year Month:** [Feb 2023]  
-**Fields:** Computer Science  
-**URL:** [https://www.semanticscholar.org/paper/465471bb5bf1a945549d6291c2d23367966b4957](https://www.semanticscholar.org/paper/465471bb5bf1a945549d6291c2d23367966b4957)  
-**arXiv:** [https://arxiv.org/abs/2302.00083](https://arxiv.org/abs/2302.00083)  
-
-**Abstract:** Abstract Retrieval-Augmented Language Modeling (RALM) methods, which condition a language model (LM) on relevant documents from a grounding corpus during generation, were shown to significantly improve language modeling performance. In addition, they can mitigate the problem of factually inaccurate text generation and provide natural source attribution mechanism. Existing RALM approaches focus on modifying the LM architecture in order to facilitate the incorporation of external information, significantly complicating deployment. This paper considers a simple alternative, which we dub In-Context RALM: leaving the LM architecture unchanged and prepending grounding documents to the input, without any further training of the LM. We show that In-Context RALM that builds on off-the-shelf general purpose retrievers provides surprisingly large LM gains across model sizes and diverse corpora. We also demonstrate that the document retrieval and ranking mechanism can be specialized to the RALM setting to further boost performance. We conclude that In-Context RALM has considerable potential to increase the prevalence of LM grounding, particularly in settings where a pretrained LM must be used without modification or even via API access.1
-
----
-
-### 14. REPLUG: Retrieval-Augmented Black-Box Language Models
-
-**Authors:** Weijia Shi, Sewon Min, Michihiro Yasunaga, et al.  
-**Year:** 2023 | **Citations:** 1,154 | **Venue:** North American Chapter of the Association for Computational Linguistics  
-**Year Month:** [Jan 2023]  
-**Fields:** Computer Science  
-**URL:** [https://www.semanticscholar.org/paper/07b14c24833400b79978b0a5f084803337e30a15](https://www.semanticscholar.org/paper/07b14c24833400b79978b0a5f084803337e30a15)  
-**arXiv:** [https://arxiv.org/abs/2301.12652](https://arxiv.org/abs/2301.12652)  
-
-**Abstract:** We introduce REPLUG, a retrieval-augmented language modeling framework that treats the language model (LM) as a black box and augments it with a tuneable retrieval model. Unlike prior retrieval-augmented LMs that train language models with special cross-attention mechanisms to encode the retrieved text, REPLUG simply prepends retrieved documents to the input for the frozen black-box LM. This simple design can be easily applied to any existing language models. Furthermore, we show that the LM can be used to supervise the retrieval model, which can then find documents that help the LM make better predictions. Our experiments demonstrate that REPLUG with the tuned retriever significantly improves the performance of GPT-3 (175B) on language modeling by 6.3%, as well as the performance of Codex on five-shot MMLU by 5.1%. Code is publicly released at github.com/swj0419/REPLUG.
-
----
-
-### 15. Evaluating Very Long-Term Conversational Memory of LLM Agents
+### 13. Evaluating Very Long-Term Conversational Memory of LLM Agents
 
 **Authors:** Adyasha Maharana, Dong-Ho Lee, S. Tulyakov, et al.  
-**Year:** 2024 | **Citations:** 1,044 | **Venue:** Annual Meeting of the Association for Computational Linguistics  
+**Year:** 2024 | **Citations:** 1,250 | **Venue:** Annual Meeting of the Association for Computational Linguistics  
 **Year Month:** [Feb 2024]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/0bf3a1867f7245b8a702093901c66b08b518eafc](https://www.semanticscholar.org/paper/0bf3a1867f7245b8a702093901c66b08b518eafc)  
@@ -300,10 +274,36 @@
 
 ---
 
+### 14. In-Context Retrieval-Augmented Language Models
+
+**Authors:** Ori Ram, Yoav Levine, Itay Dalmedigos, et al.  
+**Year:** 2023 | **Citations:** 1,228 | **Venue:** Transactions of the Association for Computational Linguistics  
+**Year Month:** [Feb 2023]  
+**Fields:** Computer Science  
+**URL:** [https://www.semanticscholar.org/paper/465471bb5bf1a945549d6291c2d23367966b4957](https://www.semanticscholar.org/paper/465471bb5bf1a945549d6291c2d23367966b4957)  
+**arXiv:** [https://arxiv.org/abs/2302.00083](https://arxiv.org/abs/2302.00083)  
+
+**Abstract:** Abstract Retrieval-Augmented Language Modeling (RALM) methods, which condition a language model (LM) on relevant documents from a grounding corpus during generation, were shown to significantly improve language modeling performance. In addition, they can mitigate the problem of factually inaccurate text generation and provide natural source attribution mechanism. Existing RALM approaches focus on modifying the LM architecture in order to facilitate the incorporation of external information, significantly complicating deployment. This paper considers a simple alternative, which we dub In-Context RALM: leaving the LM architecture unchanged and prepending grounding documents to the input, without any further training of the LM. We show that In-Context RALM that builds on off-the-shelf general purpose retrievers provides surprisingly large LM gains across model sizes and diverse corpora. We also demonstrate that the document retrieval and ranking mechanism can be specialized to the RALM setting to further boost performance. We conclude that In-Context RALM has considerable potential to increase the prevalence of LM grounding, particularly in settings where a pretrained LM must be used without modification or even via API access.1
+
+---
+
+### 15. REPLUG: Retrieval-Augmented Black-Box Language Models
+
+**Authors:** Weijia Shi, Sewon Min, Michihiro Yasunaga, et al.  
+**Year:** 2023 | **Citations:** 1,218 | **Venue:** North American Chapter of the Association for Computational Linguistics  
+**Year Month:** [Jan 2023]  
+**Fields:** Computer Science  
+**URL:** [https://www.semanticscholar.org/paper/07b14c24833400b79978b0a5f084803337e30a15](https://www.semanticscholar.org/paper/07b14c24833400b79978b0a5f084803337e30a15)  
+**arXiv:** [https://arxiv.org/abs/2301.12652](https://arxiv.org/abs/2301.12652)  
+
+**Abstract:** We introduce REPLUG, a retrieval-augmented language modeling framework that treats the language model (LM) as a black box and augments it with a tuneable retrieval model. Unlike prior retrieval-augmented LMs that train language models with special cross-attention mechanisms to encode the retrieved text, REPLUG simply prepends retrieved documents to the input for the frozen black-box LM. This simple design can be easily applied to any existing language models. Furthermore, we show that the LM can be used to supervise the retrieval model, which can then find documents that help the LM make better predictions. Our experiments demonstrate that REPLUG with the tuned retriever significantly improves the performance of GPT-3 (175B) on language modeling by 6.3%, as well as the performance of Codex on five-shot MMLU by 5.1%. Code is publicly released at github.com/swj0419/REPLUG.
+
+---
+
 ### 16. Active Retrieval Augmented Generation
 
 **Authors:** Zhengbao Jiang, Frank F. Xu, Luyu Gao, et al.  
-**Year:** 2023 | **Citations:** 938 | **Venue:** Conference on Empirical Methods in Natural Language Processing  
+**Year:** 2023 | **Citations:** 1,058 | **Venue:** Conference on Empirical Methods in Natural Language Processing  
 **Year Month:** [May 2023]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/88884b8806262a4095036041e3567d450dba39f7](https://www.semanticscholar.org/paper/88884b8806262a4095036041e3567d450dba39f7)  
@@ -316,7 +316,7 @@
 ### 17. Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory
 
 **Authors:** Prateek Chhikara, Dev Khant, Saket Aryan, et al.  
-**Year:** 2025 | **Citations:** 834 | **Venue:** European Conference on Artificial Intelligence  
+**Year:** 2025 | **Citations:** 1,009 | **Venue:** European Conference on Artificial Intelligence  
 **Year Month:** [Apr 2025]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/1d9c21a0fdb1cc16a32c5d490ebaf98436a23382](https://www.semanticscholar.org/paper/1d9c21a0fdb1cc16a32c5d490ebaf98436a23382)  
@@ -329,7 +329,7 @@
 ### 18. RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval
 
 **Authors:** Parth Sarthi, Salman Abdullah, Aditi Tuli, et al.  
-**Year:** 2024 | **Citations:** 819 | **Venue:** International Conference on Learning Representations  
+**Year:** 2024 | **Citations:** 938 | **Venue:** International Conference on Learning Representations  
 **Year Month:** [Jan 2024]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/1d40f07569482d24e3335ffb31394d4bf1567e6f](https://www.semanticscholar.org/paper/1d40f07569482d24e3335ffb31394d4bf1567e6f)  
@@ -342,7 +342,7 @@
 ### 19. Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity
 
 **Authors:** Soyeong Jeong, Jinheon Baek, Sukmin Cho, et al.  
-**Year:** 2024 | **Citations:** 770 | **Venue:** North American Chapter of the Association for Computational Linguistics  
+**Year:** 2024 | **Citations:** 921 | **Venue:** North American Chapter of the Association for Computational Linguistics  
 **Year Month:** [Mar 2024]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/e5e8c6ac537e0f5b5db14170bc232d6f9e641bbc](https://www.semanticscholar.org/paper/e5e8c6ac537e0f5b5db14170bc232d6f9e641bbc)  
@@ -355,7 +355,7 @@
 ### 20. Retrieval-Augmented Generation for AI-Generated Content: A Survey
 
 **Authors:** Penghao Zhao, Hailin Zhang, Qinhan Yu, et al.  
-**Year:** 2024 | **Citations:** 764 | **Venue:** Data Science and Engineering  
+**Year:** 2024 | **Citations:** 844 | **Venue:** Data Science and Engineering  
 **Year Month:** [Feb 2024]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/ab15463babf98fffc6f683fe2026de0725b5e1a9](https://www.semanticscholar.org/paper/ab15463babf98fffc6f683fe2026de0725b5e1a9)  
@@ -368,7 +368,7 @@
 ### 21. Benchmarking Large Language Models in Retrieval-Augmented Generation
 
 **Authors:** Jiawei Chen, Hong-Yu Lin, Xian-Pei Han, et al.  
-**Year:** 2023 | **Citations:** 719 | **Venue:** AAAI Conference on Artificial Intelligence  
+**Year:** 2023 | **Citations:** 796 | **Venue:** AAAI Conference on Artificial Intelligence  
 **Year Month:** [Sep 2023]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/28e2ecb4183ebc0eec504b12dddc677f8aef8745](https://www.semanticscholar.org/paper/28e2ecb4183ebc0eec504b12dddc677f8aef8745)  
@@ -378,23 +378,10 @@
 
 ---
 
-### 22. Benchmarking Retrieval-Augmented Generation for Medicine
-
-**Authors:** Guang-Zhi Xiong, Qiao Jin, Zhi-Yong Lu, et al.  
-**Year:** 2024 | **Citations:** 679 | **Venue:** Annual Meeting of the Association for Computational Linguistics  
-**Year Month:** [Feb 2024]  
-**Fields:** Computer Science  
-**URL:** [https://www.semanticscholar.org/paper/b798cf6af813638fab09a8af6ad0f3df6c241485](https://www.semanticscholar.org/paper/b798cf6af813638fab09a8af6ad0f3df6c241485)  
-**arXiv:** [https://arxiv.org/abs/2402.13178](https://arxiv.org/abs/2402.13178)  
-
-**Abstract:** While large language models (LLMs) have achieved state-of-the-art performance on a wide range of medical question answering (QA) tasks, they still face challenges with hallucinations and outdated knowledge. Retrieval-augmented generation (RAG) is a promising solution and has been widely adopted. However, a RAG system can involve multiple flexible components, and there is a lack of best practices regarding the optimal RAG setting for various medical purposes. To systematically evaluate such systems, we propose the Medical Information Retrieval-Augmented Generation Evaluation (MIRAGE), a first-of-its-kind benchmark including 7,663 questions from five medical QA datasets. Using MIRAGE, we conducted large-scale experiments with over 1.8 trillion prompt tokens on 41 combinations of different corpora, retrievers, and backbone LLMs through the MedRAG toolkit introduced in this work. Overall, MedRAG improves the accuracy of six different LLMs by up to 18% over chain-of-thought prompting, elevating the performance of GPT-3.5 and Mixtral to GPT-4-level. Our results show that the combination of various medical corpora and retrievers achieves the best performance. In addition, we discovered a log-linear scaling property and the"lost-in-the-middle"effects in medical RAG. We believe our comprehensive evaluations can serve as practical guidelines for implementing RAG systems for medicine.
-
----
-
-### 23. Graph Retrieval-Augmented Generation: A Survey
+### 22. Graph Retrieval-Augmented Generation: A Survey
 
 **Authors:** Boci Peng, Yun Zhu, Yong-Chao Liu, et al.  
-**Year:** 2024 | **Citations:** 673 | **Venue:** ACM Trans. Inf. Syst.  
+**Year:** 2024 | **Citations:** 787 | **Venue:** ACM Trans. Inf. Syst.  
 **Year Month:** [Aug 2024]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/9ab45aa875b56335303398e84a59a3756cd9d530](https://www.semanticscholar.org/paper/9ab45aa875b56335303398e84a59a3756cd9d530)  
@@ -404,49 +391,23 @@
 
 ---
 
-### 24. LeanDojo: Theorem Proving with Retrieval-Augmented Language Models
+### 23. Benchmarking Retrieval-Augmented Generation for Medicine
 
-**Authors:** Kaiyu Yang, Aidan M. Swope, Alex Gu, et al.  
-**Year:** 2023 | **Citations:** 637 | **Venue:** Neural Information Processing Systems  
-**Year Month:** [Jun 2023]  
-**Fields:** Computer Science, Mathematics  
-**URL:** [https://www.semanticscholar.org/paper/87875a07976c26f82705de1fc70041169e5d652b](https://www.semanticscholar.org/paper/87875a07976c26f82705de1fc70041169e5d652b)  
-**arXiv:** [https://arxiv.org/abs/2306.15626](https://arxiv.org/abs/2306.15626)  
-
-**Abstract:** Large language models (LLMs) have shown promise in proving formal theorems using proof assistants such as Lean. However, existing methods are difficult to reproduce or build on, due to private code, data, and large compute requirements. This has created substantial barriers to research on machine learning methods for theorem proving. This paper removes these barriers by introducing LeanDojo: an open-source Lean playground consisting of toolkits, data, models, and benchmarks. LeanDojo extracts data from Lean and enables interaction with the proof environment programmatically. It contains fine-grained annotations of premises in proofs, providing valuable data for premise selection: a key bottleneck in theorem proving. Using this data, we develop ReProver (Retrieval-Augmented Prover): an LLM-based prover augmented with retrieval for selecting premises from a vast math library. It is inexpensive and needs only one GPU week of training. Our retriever leverages LeanDojo's program analysis capability to identify accessible premises and hard negative examples, which makes retrieval much more effective. Furthermore, we construct a new benchmark consisting of 98,734 theorems and proofs extracted from Lean's math library. It features challenging data split requiring the prover to generalize to theorems relying on novel premises that are never used in training. We use this benchmark for training and evaluation, and experimental results demonstrate the effectiveness of ReProver over non-retrieval baselines and GPT-4. We thus provide the first set of open-source LLM-based theorem provers without any proprietary datasets and release it under a permissive MIT license to facilitate further research.
-
----
-
-### 25. RepoCoder: Repository-Level Code Completion Through Iterative Retrieval and Generation
-
-**Authors:** Fengji Zhang, B. Chen, Yue Zhang, et al.  
-**Year:** 2023 | **Citations:** 635 | **Venue:** Conference on Empirical Methods in Natural Language Processing  
-**Year Month:** [Mar 2023]  
+**Authors:** Guang-Zhi Xiong, Qiao Jin, Zhi-Yong Lu, et al.  
+**Year:** 2024 | **Citations:** 778 | **Venue:** Annual Meeting of the Association for Computational Linguistics  
+**Year Month:** [Feb 2024]  
 **Fields:** Computer Science  
-**URL:** [https://www.semanticscholar.org/paper/af5c7848417882012203ac21399977ebda695a2b](https://www.semanticscholar.org/paper/af5c7848417882012203ac21399977ebda695a2b)  
-**arXiv:** [https://arxiv.org/abs/2303.12570](https://arxiv.org/abs/2303.12570)  
+**URL:** [https://www.semanticscholar.org/paper/b798cf6af813638fab09a8af6ad0f3df6c241485](https://www.semanticscholar.org/paper/b798cf6af813638fab09a8af6ad0f3df6c241485)  
+**arXiv:** [https://arxiv.org/abs/2402.13178](https://arxiv.org/abs/2402.13178)  
 
-**Abstract:** The task of repository-level code completion is to continue writing the unfinished code based on a broader context of the repository. While for automated code completion tools, it is difficult to utilize the useful information scattered in different files. We propose RepoCoder, a simple, generic, and effective framework to address the challenge. It streamlines the repository-level code completion process by incorporating a similarity-based retriever and a pre-trained code language model in an iterative retrieval-generation pipeline. RepoCoder makes effective utilization of repository-level information for code completion and has the ability to generate code at various levels of granularity. Moreover, we propose a new benchmark RepoEval, which consists of the latest and high-quality real-world repositories covering line, API invocation, and function body completion scenarios. Experimental results indicate that RepoCoder significantly improves the In-File completion baseline by over 10% in all settings and consistently outperforms the vanilla retrieval-augmented code completion approach. Furthermore, we validate the effectiveness of RepoCoder through comprehensive analysis, providing valuable insights for future research. Our source code and benchmark are publicly available: https://github.com/microsoft/CodeT/tree/main/RepoCoder
-
----
-
-### 26. Memory-Based Model Editing at Scale
-
-**Authors:** E. Mitchell, Charles Lin, Antoine Bosselut, et al.  
-**Year:** 2022 | **Citations:** 623 | **Venue:** International Conference on Machine Learning  
-**Year Month:** [Jun 2022]  
-**Fields:** Computer Science  
-**URL:** [https://www.semanticscholar.org/paper/1d650f1afd45c59ff907396fe8b678595dcb85ea](https://www.semanticscholar.org/paper/1d650f1afd45c59ff907396fe8b678595dcb85ea)  
-**arXiv:** [https://arxiv.org/abs/2206.06520](https://arxiv.org/abs/2206.06520)  
-
-**Abstract:** Even the largest neural networks make errors, and once-correct predictions can become invalid as the world changes. Model editors make local updates to the behavior of base (pre-trained) models to inject updated knowledge or correct undesirable behaviors. Existing model editors have shown promise, but also suffer from insufficient expressiveness: they struggle to accurately model an edit's intended scope (examples affected by the edit), leading to inaccurate predictions for test inputs loosely related to the edit, and they often fail altogether after many edits. As a higher-capacity alternative, we propose Semi-Parametric Editing with a Retrieval-Augmented Counterfactual Model (SERAC), which stores edits in an explicit memory and learns to reason over them to modulate the base model's predictions as needed. To enable more rigorous evaluation of model editors, we introduce three challenging language model editing problems based on question answering, fact-checking, and dialogue generation. We find that only SERAC achieves high performance on all three problems, consistently outperforming existing approaches to model editing by a significant margin. Code, data, and additional project information will be made available at https://sites.google.com/view/serac-editing.
+**Abstract:** While large language models (LLMs) have achieved state-of-the-art performance on a wide range of medical question answering (QA) tasks, they still face challenges with hallucinations and outdated knowledge. Retrieval-augmented generation (RAG) is a promising solution and has been widely adopted. However, a RAG system can involve multiple flexible components, and there is a lack of best practices regarding the optimal RAG setting for various medical purposes. To systematically evaluate such systems, we propose the Medical Information Retrieval-Augmented Generation Evaluation (MIRAGE), a first-of-its-kind benchmark including 7,663 questions from five medical QA datasets. Using MIRAGE, we conducted large-scale experiments with over 1.8 trillion prompt tokens on 41 combinations of different corpora, retrievers, and backbone LLMs through the MedRAG toolkit introduced in this work. Overall, MedRAG improves the accuracy of six different LLMs by up to 18% over chain-of-thought prompting, elevating the performance of GPT-3.5 and Mixtral to GPT-4-level. Our results show that the combination of various medical corpora and retrievers achieves the best performance. In addition, we discovered a log-linear scaling property and the"lost-in-the-middle"effects in medical RAG. We believe our comprehensive evaluations can serve as practical guidelines for implementing RAG systems for medicine.
 
 ---
 
-### 27. AI Agents vs. Agentic AI: A Conceptual Taxonomy, Applications and Challenges
+### 24. AI Agents vs. Agentic AI: A Conceptual Taxonomy, Applications and Challenges
 
 **Authors:** Ranjan Sapkota, Konstantinos I. Roumeliotis, Manoj Karkee  
-**Year:** 2025 | **Citations:** 615 | **Venue:** Information Fusion  
+**Year:** 2025 | **Citations:** 717 | **Venue:** Information Fusion  
 **Year Month:** [May 2025]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/986e813f4c4f36786c3642cb9c8718586e47bdcf](https://www.semanticscholar.org/paper/986e813f4c4f36786c3642cb9c8718586e47bdcf)  
@@ -456,23 +417,36 @@
 
 ---
 
-### 28. Enhancing Retrieval-Augmented Large Language Models with Iterative Retrieval-Generation Synergy
+### 25. RepoCoder: Repository-Level Code Completion Through Iterative Retrieval and Generation
 
-**Authors:** Zhihong Shao, Yeyun Gong, Ye-Long Shen, et al.  
-**Year:** 2023 | **Citations:** 609 | **Venue:** Conference on Empirical Methods in Natural Language Processing  
-**Year Month:** [May 2023]  
+**Authors:** Fengji Zhang, B. Chen, Yue Zhang, et al.  
+**Year:** 2023 | **Citations:** 698 | **Venue:** Conference on Empirical Methods in Natural Language Processing  
+**Year Month:** [Mar 2023]  
 **Fields:** Computer Science  
-**URL:** [https://www.semanticscholar.org/paper/a1675f47125aa409525c5f759b5e6bcc1c8831aa](https://www.semanticscholar.org/paper/a1675f47125aa409525c5f759b5e6bcc1c8831aa)  
-**arXiv:** [https://arxiv.org/abs/2305.15294](https://arxiv.org/abs/2305.15294)  
+**URL:** [https://www.semanticscholar.org/paper/af5c7848417882012203ac21399977ebda695a2b](https://www.semanticscholar.org/paper/af5c7848417882012203ac21399977ebda695a2b)  
+**arXiv:** [https://arxiv.org/abs/2303.12570](https://arxiv.org/abs/2303.12570)  
 
-**Abstract:** Large language models are powerful text processors and reasoners, but are still subject to limitations including outdated knowledge and hallucinations, which necessitates connecting them to the world. Retrieval-augmented large language models have raised extensive attention for grounding model generation on external knowledge. However, retrievers struggle to capture relevance, especially for queries with complex information needs. Recent work has proposed to improve relevance modeling by having large language models actively involved in retrieval, i.e., to improve retrieval with generation. In this paper, we show that strong performance can be achieved by a method we call Iter-RetGen, which synergizes retrieval and generation in an iterative manner. A model output shows what might be needed to finish a task, and thus provides an informative context for retrieving more relevant knowledge which in turn helps generate a better output in the next iteration. Compared with recent work which interleaves retrieval with generation when producing an output, Iter-RetGen processes all retrieved knowledge as a whole and largely preserves the flexibility in generation without structural constraints. We evaluate Iter-RetGen on multi-hop question answering, fact verification, and commonsense reasoning, and show that it can flexibly leverage parametric knowledge and non-parametric knowledge, and is superior to or competitive with state-of-the-art retrieval-augmented baselines while causing fewer overheads of retrieval and generation. We can further improve performance via generation-augmented retrieval adaptation.
+**Abstract:** The task of repository-level code completion is to continue writing the unfinished code based on a broader context of the repository. While for automated code completion tools, it is difficult to utilize the useful information scattered in different files. We propose RepoCoder, a simple, generic, and effective framework to address the challenge. It streamlines the repository-level code completion process by incorporating a similarity-based retriever and a pre-trained code language model in an iterative retrieval-generation pipeline. RepoCoder makes effective utilization of repository-level information for code completion and has the ability to generate code at various levels of granularity. Moreover, we propose a new benchmark RepoEval, which consists of the latest and high-quality real-world repositories covering line, API invocation, and function body completion scenarios. Experimental results indicate that RepoCoder significantly improves the In-File completion baseline by over 10% in all settings and consistently outperforms the vanilla retrieval-augmented code completion approach. Furthermore, we validate the effectiveness of RepoCoder through comprehensive analysis, providing valuable insights for future research. Our source code and benchmark are publicly available: https://github.com/microsoft/CodeT/tree/main/RepoCoder
 
 ---
 
-### 29. AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases
+### 26. LeanDojo: Theorem Proving with Retrieval-Augmented Language Models
+
+**Authors:** Kaiyu Yang, Aidan M. Swope, Alex Gu, et al.  
+**Year:** 2023 | **Citations:** 691 | **Venue:** Neural Information Processing Systems  
+**Year Month:** [Jun 2023]  
+**Fields:** Computer Science, Mathematics  
+**URL:** [https://www.semanticscholar.org/paper/87875a07976c26f82705de1fc70041169e5d652b](https://www.semanticscholar.org/paper/87875a07976c26f82705de1fc70041169e5d652b)  
+**arXiv:** [https://arxiv.org/abs/2306.15626](https://arxiv.org/abs/2306.15626)  
+
+**Abstract:** Large language models (LLMs) have shown promise in proving formal theorems using proof assistants such as Lean. However, existing methods are difficult to reproduce or build on, due to private code, data, and large compute requirements. This has created substantial barriers to research on machine learning methods for theorem proving. This paper removes these barriers by introducing LeanDojo: an open-source Lean playground consisting of toolkits, data, models, and benchmarks. LeanDojo extracts data from Lean and enables interaction with the proof environment programmatically. It contains fine-grained annotations of premises in proofs, providing valuable data for premise selection: a key bottleneck in theorem proving. Using this data, we develop ReProver (Retrieval-Augmented Prover): an LLM-based prover augmented with retrieval for selecting premises from a vast math library. It is inexpensive and needs only one GPU week of training. Our retriever leverages LeanDojo's program analysis capability to identify accessible premises and hard negative examples, which makes retrieval much more effective. Furthermore, we construct a new benchmark consisting of 98,734 theorems and proofs extracted from Lean's math library. It features challenging data split requiring the prover to generalize to theorems relying on novel premises that are never used in training. We use this benchmark for training and evaluation, and experimental results demonstrate the effectiveness of ReProver over non-retrieval baselines and GPT-4. We thus provide the first set of open-source LLM-based theorem provers without any proprietary datasets and release it under a permissive MIT license to facilitate further research.
+
+---
+
+### 27. AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases
 
 **Authors:** Zhaorun Chen, Zhen Xiang, Chao-Wei Xiao, et al.  
-**Year:** 2024 | **Citations:** 579 | **Venue:** Neural Information Processing Systems  
+**Year:** 2024 | **Citations:** 677 | **Venue:** Neural Information Processing Systems  
 **Year Month:** [Jul 2024]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/b6948a9e8b3eec5a56a80c69727154fcd7ececce](https://www.semanticscholar.org/paper/b6948a9e8b3eec5a56a80c69727154fcd7ececce)  
@@ -482,10 +456,10 @@
 
 ---
 
-### 30. LightRAG: Simple and Fast Retrieval-Augmented Generation
+### 28. LightRAG: Simple and Fast Retrieval-Augmented Generation
 
 **Authors:** Zirui Guo, Lianghao Xia, Yanhua Yu, et al.  
-**Year:** 2024 | **Citations:** 562 | **Venue:** Conference on Empirical Methods in Natural Language Processing  
+**Year:** 2024 | **Citations:** 673 | **Venue:** Conference on Empirical Methods in Natural Language Processing  
 **Year Month:** [Oct 2024]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/1ea143c34b9bc359780f79ba4d68dee68bcc1129](https://www.semanticscholar.org/paper/1ea143c34b9bc359780f79ba4d68dee68bcc1129)  
@@ -495,15 +469,41 @@
 
 ---
 
+### 29. Memory-Based Model Editing at Scale
+
+**Authors:** E. Mitchell, Charles Lin, Antoine Bosselut, et al.  
+**Year:** 2022 | **Citations:** 659 | **Venue:** International Conference on Machine Learning  
+**Year Month:** [Jun 2022]  
+**Fields:** Computer Science  
+**URL:** [https://www.semanticscholar.org/paper/1d650f1afd45c59ff907396fe8b678595dcb85ea](https://www.semanticscholar.org/paper/1d650f1afd45c59ff907396fe8b678595dcb85ea)  
+**arXiv:** [https://arxiv.org/abs/2206.06520](https://arxiv.org/abs/2206.06520)  
+
+**Abstract:** Even the largest neural networks make errors, and once-correct predictions can become invalid as the world changes. Model editors make local updates to the behavior of base (pre-trained) models to inject updated knowledge or correct undesirable behaviors. Existing model editors have shown promise, but also suffer from insufficient expressiveness: they struggle to accurately model an edit's intended scope (examples affected by the edit), leading to inaccurate predictions for test inputs loosely related to the edit, and they often fail altogether after many edits. As a higher-capacity alternative, we propose Semi-Parametric Editing with a Retrieval-Augmented Counterfactual Model (SERAC), which stores edits in an explicit memory and learns to reason over them to modulate the base model's predictions as needed. To enable more rigorous evaluation of model editors, we introduce three challenging language model editing problems based on question answering, fact-checking, and dialogue generation. We find that only SERAC achieves high performance on all three problems, consistently outperforming existing approaches to model editing by a significant margin. Code, data, and additional project information will be made available at https://sites.google.com/view/serac-editing.
+
+---
+
+### 30. Enhancing Retrieval-Augmented Large Language Models with Iterative Retrieval-Generation Synergy
+
+**Authors:** Zhihong Shao, Yeyun Gong, Ye-Long Shen, et al.  
+**Year:** 2023 | **Citations:** 656 | **Venue:** Conference on Empirical Methods in Natural Language Processing  
+**Year Month:** [May 2023]  
+**Fields:** Computer Science  
+**URL:** [https://www.semanticscholar.org/paper/a1675f47125aa409525c5f759b5e6bcc1c8831aa](https://www.semanticscholar.org/paper/a1675f47125aa409525c5f759b5e6bcc1c8831aa)  
+**arXiv:** [https://arxiv.org/abs/2305.15294](https://arxiv.org/abs/2305.15294)  
+
+**Abstract:** Large language models are powerful text processors and reasoners, but are still subject to limitations including outdated knowledge and hallucinations, which necessitates connecting them to the world. Retrieval-augmented large language models have raised extensive attention for grounding model generation on external knowledge. However, retrievers struggle to capture relevance, especially for queries with complex information needs. Recent work has proposed to improve relevance modeling by having large language models actively involved in retrieval, i.e., to improve retrieval with generation. In this paper, we show that strong performance can be achieved by a method we call Iter-RetGen, which synergizes retrieval and generation in an iterative manner. A model output shows what might be needed to finish a task, and thus provides an informative context for retrieving more relevant knowledge which in turn helps generate a better output in the next iteration. Compared with recent work which interleaves retrieval with generation when producing an output, Iter-RetGen processes all retrieved knowledge as a whole and largely preserves the flexibility in generation without structural constraints. We evaluate Iter-RetGen on multi-hop question answering, fact verification, and commonsense reasoning, and show that it can flexibly leverage parametric knowledge and non-parametric knowledge, and is superior to or competitive with state-of-the-art retrieval-augmented baselines while causing fewer overheads of retrieval and generation. We can further improve performance via generation-augmented retrieval adaptation.
+
+---
+
 
 ## AI Agents
 
-*Retrieved: 2026-10-27 01:23:11*
+*Retrieved: 2026-12-07 05:31:19*
 
 ### 1. Qwen3 Technical Report
 
 **Authors:** An Yang, An-Feng Li, Baosong Yang, et al.  
-**Year:** 2025 | **Citations:** 9,640 | **Venue:**   
+**Year:** 2025 | **Citations:** 11,029 | **Venue:**   
 **Year Month:** [May 2025]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/d2d84d56f730f81d276a02b48d5d44db5bde0b4a](https://www.semanticscholar.org/paper/d2d84d56f730f81d276a02b48d5d44db5bde0b4a)  
@@ -516,7 +516,7 @@
 ### 2. Reflexion: language agents with verbal reinforcement learning
 
 **Authors:** Noah Shinn, Federico Cassano, Edward Berman, et al.  
-**Year:** 2023 | **Citations:** 6,312 | **Venue:** Neural Information Processing Systems  
+**Year:** 2023 | **Citations:** 7,279 | **Venue:** Neural Information Processing Systems  
 **Year Month:** [Mar 2023]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/0671fd553dd670a4e820553a974bc48040ba0819](https://www.semanticscholar.org/paper/0671fd553dd670a4e820553a974bc48040ba0819)  
@@ -529,7 +529,7 @@
 ### 3. Generative Agents: Interactive Simulacra of Human Behavior
 
 **Authors:** J. Park, Joseph O'Brien, C. Cai, et al.  
-**Year:** 2023 | **Citations:** 6,146 | **Venue:** ACM Symposium on User Interface Software and Technology  
+**Year:** 2023 | **Citations:** 6,872 | **Venue:** ACM Symposium on User Interface Software and Technology  
 **Year Month:** [Apr 2023]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/5278a8eb2ba2429d4029745caf4e661080073c81](https://www.semanticscholar.org/paper/5278a8eb2ba2429d4029745caf4e661080073c81)  
@@ -542,7 +542,7 @@
 ### 4. A Survey of Large Language Models
 
 **Authors:** W. Zhao, Kun Zhou, Junyi Li, et al.  
-**Year:** 2023 | **Citations:** 5,173 | **Venue:** Frontiers Comput. Sci.  
+**Year:** 2023 | **Citations:** 5,444 | **Venue:** Frontiers Comput. Sci.  
 **Year Month:** [Mar 2023]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/36709000a9272e941338244ef80ff5ab1dd2bba1](https://www.semanticscholar.org/paper/36709000a9272e941338244ef80ff5ab1dd2bba1)  
@@ -552,23 +552,10 @@
 
 ---
 
-### 5. Qwen Technical Report
-
-**Authors:** Jinze Bai, Shuai Bai, Yun-Fei Chu, et al.  
-**Year:** 2023 | **Citations:** 4,498 | **Venue:** arXiv.org  
-**Year Month:** [Sep 2023]  
-**Fields:** Computer Science  
-**URL:** [https://www.semanticscholar.org/paper/5fc1a3a49e8f1d106118b69d1d6be3b6caa23da0](https://www.semanticscholar.org/paper/5fc1a3a49e8f1d106118b69d1d6be3b6caa23da0)  
-**arXiv:** [https://arxiv.org/abs/2309.16609](https://arxiv.org/abs/2309.16609)  
-
-**Abstract:** Large language models (LLMs) have revolutionized the field of artificial intelligence, enabling natural language processing tasks that were previously thought to be exclusive to humans. In this work, we introduce Qwen, the first installment of our large language model series. Qwen is a comprehensive language model series that encompasses distinct models with varying parameter counts. It includes Qwen, the base pretrained language models, and Qwen-Chat, the chat models finetuned with human alignment techniques. The base language models consistently demonstrate superior performance across a multitude of downstream tasks, and the chat models, particularly those trained using Reinforcement Learning from Human Feedback (RLHF), are highly competitive. The chat models possess advanced tool-use and planning capabilities for creating agent applications, showcasing impressive performance even when compared to bigger models on complex tasks like utilizing a code interpreter. Furthermore, we have developed coding-specialized models, Code-Qwen and Code-Qwen-Chat, as well as mathematics-focused models, Math-Qwen-Chat, which are built upon base language models. These models demonstrate significantly improved performance in comparison with open-source models, and slightly fall behind the proprietary models.
-
----
-
-### 6. A survey on large language model based autonomous agents
+### 5. A survey on large language model based autonomous agents
 
 **Authors:** Lei Wang, Chengbang Ma, Xue-Yang Feng, et al.  
-**Year:** 2023 | **Citations:** 4,239 | **Venue:** Frontiers of Computer Science  
+**Year:** 2023 | **Citations:** 4,739 | **Venue:** Frontiers of Computer Science  
 **Year Month:** [Aug 2023]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/28c6ac721f54544162865f41c5692e70d61bccab](https://www.semanticscholar.org/paper/28c6ac721f54544162865f41c5692e70d61bccab)  
@@ -578,10 +565,23 @@
 
 ---
 
+### 6. Qwen Technical Report
+
+**Authors:** Jinze Bai, Shuai Bai, Yun-Fei Chu, et al.  
+**Year:** 2023 | **Citations:** 4,714 | **Venue:** arXiv.org  
+**Year Month:** [Sep 2023]  
+**Fields:** Computer Science  
+**URL:** [https://www.semanticscholar.org/paper/5fc1a3a49e8f1d106118b69d1d6be3b6caa23da0](https://www.semanticscholar.org/paper/5fc1a3a49e8f1d106118b69d1d6be3b6caa23da0)  
+**arXiv:** [https://arxiv.org/abs/2309.16609](https://arxiv.org/abs/2309.16609)  
+
+**Abstract:** Large language models (LLMs) have revolutionized the field of artificial intelligence, enabling natural language processing tasks that were previously thought to be exclusive to humans. In this work, we introduce Qwen, the first installment of our large language model series. Qwen is a comprehensive language model series that encompasses distinct models with varying parameter counts. It includes Qwen, the base pretrained language models, and Qwen-Chat, the chat models finetuned with human alignment techniques. The base language models consistently demonstrate superior performance across a multitude of downstream tasks, and the chat models, particularly those trained using Reinforcement Learning from Human Feedback (RLHF), are highly competitive. The chat models possess advanced tool-use and planning capabilities for creating agent applications, showcasing impressive performance even when compared to bigger models on complex tasks like utilizing a code interpreter. Furthermore, we have developed coding-specialized models, Code-Qwen and Code-Qwen-Chat, as well as mathematics-focused models, Math-Qwen-Chat, which are built upon base language models. These models demonstrate significantly improved performance in comparison with open-source models, and slightly fall behind the proprietary models.
+
+---
+
 ### 7. Do As I Can, Not As I Say: Grounding Language in Robotic Affordances
 
 **Authors:** Brian Ichter, Anthony Brohan, Yevgen Chebotar, et al.  
-**Year:** 2022 | **Citations:** 4,043 | **Venue:** Conference on Robot Learning  
+**Year:** 2022 | **Citations:** 4,443 | **Venue:** Conference on Robot Learning  
 **Year Month:** [Apr 2022]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/cb5e3f085caefd1f3d5e08637ab55d39e61234fc](https://www.semanticscholar.org/paper/cb5e3f085caefd1f3d5e08637ab55d39e61234fc)  
@@ -594,7 +594,7 @@
 ### 8. A Survey on Evaluation of Large Language Models
 
 **Authors:** Yu-Peng Chang, Xu Wang, Jin-Dong Wang, et al.  
-**Year:** 2023 | **Citations:** 3,955 | **Venue:** ACM Transactions on Intelligent Systems and Technology  
+**Year:** 2023 | **Citations:** 4,192 | **Venue:** ACM Transactions on Intelligent Systems and Technology  
 **Year Month:** [Jul 2023]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/888728745dbb769e29ed475d4f7661eebe1a71cf](https://www.semanticscholar.org/paper/888728745dbb769e29ed475d4f7661eebe1a71cf)  
@@ -607,7 +607,7 @@
 ### 9. Qwen3-VL Technical Report
 
 **Authors:** Shuai Bai, Yuxuan Cai, Rui-Zhe Chen, et al.  
-**Year:** 2025 | **Citations:** 2,966 | **Venue:** arXiv.org  
+**Year:** 2025 | **Citations:** 3,974 | **Venue:** arXiv.org  
 **Year Month:** [Nov 2025]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/15538df854dd33351dfb5cefd7e8f3340c8936c3](https://www.semanticscholar.org/paper/15538df854dd33351dfb5cefd7e8f3340c8936c3)  
@@ -620,7 +620,7 @@
 ### 10. Voyager: An Open-Ended Embodied Agent with Large Language Models
 
 **Authors:** Guanzhi Wang, Yuqi Xie, Yunfan Jiang, et al.  
-**Year:** 2023 | **Citations:** 2,714 | **Venue:** Trans. Mach. Learn. Res.  
+**Year:** 2023 | **Citations:** 3,104 | **Venue:** Trans. Mach. Learn. Res.  
 **Year Month:** [May 2023]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/f197bf0fc2f228483f6af3285000d54d8d97f9eb](https://www.semanticscholar.org/paper/f197bf0fc2f228483f6af3285000d54d8d97f9eb)  
@@ -630,36 +630,10 @@
 
 ---
 
-### 11. MetaGPT: Meta Programming for Multi-Agent Collaborative Framework
-
-**Authors:** Si-Rui Hong, Xia-Wu Zheng, Jonathan P. Chen, et al.  
-**Year:** 2023 | **Citations:** 2,691 | **Venue:** arXiv.org  
-**Year Month:** [Aug 2023]  
-**Fields:** Computer Science  
-**URL:** [https://www.semanticscholar.org/paper/703035b483c181953de1b55b5fd59cd4cd4cf211](https://www.semanticscholar.org/paper/703035b483c181953de1b55b5fd59cd4cd4cf211)  
-**arXiv:** [https://arxiv.org/abs/2308.00352](https://arxiv.org/abs/2308.00352)  
-
-**Abstract:** Recently, remarkable progress has been made in automated task-solving through the use of multi-agent driven by large language models (LLMs). However, existing LLM-based multi-agent works primarily focus on solving simple dialogue tasks, and complex tasks are rarely studied, mainly due to the LLM hallucination problem. This type of hallucination becomes cascading when naively chaining multiple intelligent agents, resulting in a failure to effectively address complex problems. Therefore, we introduce MetaGPT, an innovative framework that incorporates efficient human workflows as a meta programming approach into LLM-based multi-agent collaboration. Specifically, MetaGPT encodes Standardized Operating Procedures (SOPs) into prompts to enhance structured coordination. Subsequently, it mandates modular outputs, empowering agents with domain expertise comparable to human professionals, to validate outputs and minimize compounded errors. In this way, MetaGPT leverages the assembly line paradigm to assign diverse roles to various agents, thereby establishing a framework that can effectively and cohesively deconstruct complex multi-agent collaborative problems. Our experiments on collaborative software engineering benchmarks demonstrate that MetaGPT generates more coherent and correct solutions compared to existing chat-based multi-agent systems. This highlights the potential of integrating human domain knowledge into multi-agent systems, thereby creating new opportunities to tackle complex real-world challenges. The GitHub repository of this project is publicly available on:https://github.com/geekan/MetaGPT.
-
----
-
-### 12. WebArena: A Realistic Web Environment for Building Autonomous Agents
-
-**Authors:** Shuyan Zhou, Frank F. Xu, Hao Zhu, et al.  
-**Year:** 2023 | **Citations:** 2,368 | **Venue:** International Conference on Learning Representations  
-**Year Month:** [Jul 2023]  
-**Fields:** Computer Science  
-**URL:** [https://www.semanticscholar.org/paper/e41482f4ee984f17382f6cdd900df094d928be06](https://www.semanticscholar.org/paper/e41482f4ee984f17382f6cdd900df094d928be06)  
-**arXiv:** [https://arxiv.org/abs/2307.13854](https://arxiv.org/abs/2307.13854)  
-
-**Abstract:** With advances in generative AI, there is now potential for autonomous agents to manage daily tasks via natural language commands. However, current agents are primarily created and tested in simplified synthetic environments, leading to a disconnect with real-world scenarios. In this paper, we build an environment for language-guided agents that is highly realistic and reproducible. Specifically, we focus on agents that perform tasks on the web, and create an environment with fully functional websites from four common domains: e-commerce, social forum discussions, collaborative software development, and content management. Our environment is enriched with tools (e.g., a map) and external knowledge bases (e.g., user manuals) to encourage human-like task-solving. Building upon our environment, we release a set of benchmark tasks focusing on evaluating the functional correctness of task completions. The tasks in our benchmark are diverse, long-horizon, and designed to emulate tasks that humans routinely perform on the internet. We experiment with several baseline agents, integrating recent techniques such as reasoning before acting. The results demonstrate that solving complex tasks is challenging: our best GPT-4-based agent only achieves an end-to-end task success rate of 14.41%, significantly lower than the human performance of 78.24%. These results highlight the need for further development of robust agents, that current state-of-the-art large language models are far from perfect performance in these real-life tasks, and that WebArena can be used to measure such progress.
-
----
-
-### 13. SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering
+### 11. SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering
 
 **Authors:** John Yang, Carlos E. Jimenez, Alexander Wettig, et al.  
-**Year:** 2024 | **Citations:** 2,275 | **Venue:** Neural Information Processing Systems  
+**Year:** 2024 | **Citations:** 2,802 | **Venue:** Neural Information Processing Systems  
 **Year Month:** [May 2024]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/1c3c531fc0fbe79f97f367ed3648de8467caeeaa](https://www.semanticscholar.org/paper/1c3c531fc0fbe79f97f367ed3648de8467caeeaa)  
@@ -669,10 +643,23 @@
 
 ---
 
-### 14. The Rise and Potential of Large Language Model Based Agents: A Survey
+### 12. WebArena: A Realistic Web Environment for Building Autonomous Agents
+
+**Authors:** Shuyan Zhou, Frank F. Xu, Hao Zhu, et al.  
+**Year:** 2023 | **Citations:** 2,688 | **Venue:** International Conference on Learning Representations  
+**Year Month:** [Jul 2023]  
+**Fields:** Computer Science  
+**URL:** [https://www.semanticscholar.org/paper/e41482f4ee984f17382f6cdd900df094d928be06](https://www.semanticscholar.org/paper/e41482f4ee984f17382f6cdd900df094d928be06)  
+**arXiv:** [https://arxiv.org/abs/2307.13854](https://arxiv.org/abs/2307.13854)  
+
+**Abstract:** With advances in generative AI, there is now potential for autonomous agents to manage daily tasks via natural language commands. However, current agents are primarily created and tested in simplified synthetic environments, leading to a disconnect with real-world scenarios. In this paper, we build an environment for language-guided agents that is highly realistic and reproducible. Specifically, we focus on agents that perform tasks on the web, and create an environment with fully functional websites from four common domains: e-commerce, social forum discussions, collaborative software development, and content management. Our environment is enriched with tools (e.g., a map) and external knowledge bases (e.g., user manuals) to encourage human-like task-solving. Building upon our environment, we release a set of benchmark tasks focusing on evaluating the functional correctness of task completions. The tasks in our benchmark are diverse, long-horizon, and designed to emulate tasks that humans routinely perform on the internet. We experiment with several baseline agents, integrating recent techniques such as reasoning before acting. The results demonstrate that solving complex tasks is challenging: our best GPT-4-based agent only achieves an end-to-end task success rate of 14.41%, significantly lower than the human performance of 78.24%. These results highlight the need for further development of robust agents, that current state-of-the-art large language models are far from perfect performance in these real-life tasks, and that WebArena can be used to measure such progress.
+
+---
+
+### 13. The Rise and Potential of Large Language Model Based Agents: A Survey
 
 **Authors:** Zhiheng Xi, Wen-Xiang Chen, Xin Guo, et al.  
-**Year:** 2023 | **Citations:** 2,164 | **Venue:** arXiv.org  
+**Year:** 2023 | **Citations:** 2,326 | **Venue:** arXiv.org  
 **Year Month:** [Sep 2023]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/0c72450890a54b68d63baa99376131fda8f06cf9](https://www.semanticscholar.org/paper/0c72450890a54b68d63baa99376131fda8f06cf9)  
@@ -682,10 +669,10 @@
 
 ---
 
-### 15. CAMEL: Communicative Agents for "Mind" Exploration of Large Language Model Society
+### 14. CAMEL: Communicative Agents for "Mind" Exploration of Large Language Model Society
 
 **Authors:** G. Li, Hasan Hammoud, Hani Itani, et al.  
-**Year:** 2023 | **Citations:** 2,082 | **Venue:** Neural Information Processing Systems  
+**Year:** 2023 | **Citations:** 2,298 | **Venue:** Neural Information Processing Systems  
 **Year Month:** [Mar 2023]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/7bf72a3b5fbac8bc0f461780810fbc781c28ef53](https://www.semanticscholar.org/paper/7bf72a3b5fbac8bc0f461780810fbc781c28ef53)  
@@ -695,10 +682,10 @@
 
 ---
 
-### 16. MathVista: Evaluating Mathematical Reasoning of Foundation Models in Visual Contexts
+### 15. MathVista: Evaluating Mathematical Reasoning of Foundation Models in Visual Contexts
 
 **Authors:** Pan Lu, Hritik Bansal, Tony Xia, et al.  
-**Year:** 2023 | **Citations:** 2,028 | **Venue:** International Conference on Learning Representations  
+**Year:** 2023 | **Citations:** 2,178 | **Venue:** International Conference on Learning Representations  
 **Year Month:** [Oct 2023]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/8946891e94831adc8cddb0d32311cce2445c96d2](https://www.semanticscholar.org/paper/8946891e94831adc8cddb0d32311cce2445c96d2)  
@@ -708,49 +695,10 @@
 
 ---
 
-### 17. HuggingGPT: Solving AI Tasks with ChatGPT and its Friends in Hugging Face
-
-**Authors:** Yongliang Shen, Kai-Tao Song, Xu Tan, et al.  
-**Year:** 2023 | **Citations:** 1,835 | **Venue:** Neural Information Processing Systems  
-**Year Month:** [Mar 2023]  
-**Fields:** Computer Science  
-**URL:** [https://www.semanticscholar.org/paper/d1120d67b700e4dfe8b39eb1e48fbdea4e1a0c43](https://www.semanticscholar.org/paper/d1120d67b700e4dfe8b39eb1e48fbdea4e1a0c43)  
-**arXiv:** [https://arxiv.org/abs/2303.17580](https://arxiv.org/abs/2303.17580)  
-
-**Abstract:** Solving complicated AI tasks with different domains and modalities is a key step toward artificial general intelligence. While there are numerous AI models available for various domains and modalities, they cannot handle complicated AI tasks autonomously. Considering large language models (LLMs) have exhibited exceptional abilities in language understanding, generation, interaction, and reasoning, we advocate that LLMs could act as a controller to manage existing AI models to solve complicated AI tasks, with language serving as a generic interface to empower this. Based on this philosophy, we present HuggingGPT, an LLM-powered agent that leverages LLMs (e.g., ChatGPT) to connect various AI models in machine learning communities (e.g., Hugging Face) to solve AI tasks. Specifically, we use ChatGPT to conduct task planning when receiving a user request, select models according to their function descriptions available in Hugging Face, execute each subtask with the selected AI model, and summarize the response according to the execution results. By leveraging the strong language capability of ChatGPT and abundant AI models in Hugging Face, HuggingGPT can tackle a wide range of sophisticated AI tasks spanning different modalities and domains and achieve impressive results in language, vision, speech, and other challenging tasks, which paves a new way towards the realization of artificial general intelligence.
-
----
-
-### 18. Language Models as Zero-Shot Planners: Extracting Actionable Knowledge for Embodied Agents
-
-**Authors:** Wen-Long Huang, P. Abbeel, Deepak Pathak, et al.  
-**Year:** 2022 | **Citations:** 1,774 | **Venue:** International Conference on Machine Learning  
-**Year Month:** [Jan 2022]  
-**Fields:** Computer Science  
-**URL:** [https://www.semanticscholar.org/paper/92a8f7f09f3705cb5a6009a42220a6f01ea084e8](https://www.semanticscholar.org/paper/92a8f7f09f3705cb5a6009a42220a6f01ea084e8)  
-**arXiv:** [https://arxiv.org/abs/2201.07207](https://arxiv.org/abs/2201.07207)  
-
-**Abstract:** Can world knowledge learned by large language models (LLMs) be used to act in interactive environments? In this paper, we investigate the possibility of grounding high-level tasks, expressed in natural language (e.g."make breakfast"), to a chosen set of actionable steps (e.g."open fridge"). While prior work focused on learning from explicit step-by-step examples of how to act, we surprisingly find that if pre-trained LMs are large enough and prompted appropriately, they can effectively decompose high-level tasks into mid-level plans without any further training. However, the plans produced naively by LLMs often cannot map precisely to admissible actions. We propose a procedure that conditions on existing demonstrations and semantically translates the plans to admissible actions. Our evaluation in the recent VirtualHome environment shows that the resulting method substantially improves executability over the LLM baseline. The conducted human evaluation reveals a trade-off between executability and correctness but shows a promising sign towards extracting actionable knowledge from language models. Website at https://huangwl18.github.io/language-planner
-
----
-
-### 19. Inner Monologue: Embodied Reasoning through Planning with Language Models
-
-**Authors:** Wen-Long Huang, F. Xia, Ted Xiao, et al.  
-**Year:** 2022 | **Citations:** 1,764 | **Venue:** Conference on Robot Learning  
-**Year Month:** [Jul 2022]  
-**Fields:** Computer Science  
-**URL:** [https://www.semanticscholar.org/paper/f3cf71c51b882fe3111d71c4bf104297d38197f8](https://www.semanticscholar.org/paper/f3cf71c51b882fe3111d71c4bf104297d38197f8)  
-**arXiv:** [https://arxiv.org/abs/2207.05608](https://arxiv.org/abs/2207.05608)  
-
-**Abstract:** Recent works have shown how the reasoning capabilities of Large Language Models (LLMs) can be applied to domains beyond natural language processing, such as planning and interaction for robots. These embodied problems require an agent to understand many semantic aspects of the world: the repertoire of skills available, how these skills influence the world, and how changes to the world map back to the language. LLMs planning in embodied environments need to consider not just what skills to do, but also how and when to do them - answers that change over time in response to the agent's own choices. In this work, we investigate to what extent LLMs used in such embodied contexts can reason over sources of feedback provided through natural language, without any additional training. We propose that by leveraging environment feedback, LLMs are able to form an inner monologue that allows them to more richly process and plan in robotic control scenarios. We investigate a variety of sources of feedback, such as success detection, scene description, and human interaction. We find that closed-loop language feedback significantly improves high-level instruction completion on three domains, including simulated and real table top rearrangement tasks and long-horizon mobile manipulation tasks in a kitchen environment in the real world.
-
----
-
-### 20. SGLang: Efficient Execution of Structured Language Model Programs
+### 16. SGLang: Efficient Execution of Structured Language Model Programs
 
 **Authors:** Lian-Min Zheng, Liangsheng Yin, Zhiqiang Xie, et al.  
-**Year:** 2023 | **Citations:** 1,723 | **Venue:** Neural Information Processing Systems  
+**Year:** 2023 | **Citations:** 2,138 | **Venue:** Neural Information Processing Systems  
 **Year Month:** [Dec 2023]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/eb95c327260725498404eb43ec370d419b8d92c7](https://www.semanticscholar.org/paper/eb95c327260725498404eb43ec370d419b8d92c7)  
@@ -760,10 +708,10 @@
 
 ---
 
-### 21. MemGPT: Towards LLMs as Operating Systems
+### 17. MemGPT: Towards LLMs as Operating Systems
 
 **Authors:** Charles Packer, Sarah Wooders, Kevin Lin, et al.  
-**Year:** 2023 | **Citations:** 1,705 | **Venue:** arXiv.org  
+**Year:** 2023 | **Citations:** 2,046 | **Venue:** arXiv.org  
 **Year Month:** [Oct 2023]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/908dad62c0e43d80e3e3cb3c0402f7c71c70499c](https://www.semanticscholar.org/paper/908dad62c0e43d80e3e3cb3c0402f7c71c70499c)  
@@ -773,36 +721,10 @@
 
 ---
 
-### 22. Ethical and social risks of harm from Language Models
-
-**Authors:** Laura Weidinger, John F. J. Mellor, Maribeth Rauh, et al.  
-**Year:** 2021 | **Citations:** 1,704 | **Venue:** arXiv.org  
-**Year Month:** [Dec 2021]  
-**Fields:** Computer Science  
-**URL:** [https://www.semanticscholar.org/paper/fd1b829261ba04bb92e0ab60c4f6e7cea0d99fbf](https://www.semanticscholar.org/paper/fd1b829261ba04bb92e0ab60c4f6e7cea0d99fbf)  
-**arXiv:** [https://arxiv.org/abs/2112.04359](https://arxiv.org/abs/2112.04359)  
-
-**Abstract:** This paper aims to help structure the risk landscape associated with large-scale Language Models (LMs). In order to foster advances in responsible innovation, an in-depth understanding of the potential risks posed by these models is needed. A wide range of established and anticipated risks are analysed in detail, drawing on multidisciplinary expertise and literature from computer science, linguistics, and social sciences. We outline six specific risk areas: I. Discrimination, Exclusion and Toxicity, II. Information Hazards, III. Misinformation Harms, V. Malicious Uses, V. Human-Computer Interaction Harms, VI. Automation, Access, and Environmental Harms. The first area concerns the perpetuation of stereotypes, unfair discrimination, exclusionary norms, toxic language, and lower performance by social group for LMs. The second focuses on risks from private data leaks or LMs correctly inferring sensitive information. The third addresses risks arising from poor, false or misleading information including in sensitive domains, and knock-on risks such as the erosion of trust in shared information. The fourth considers risks from actors who try to use LMs to cause harm. The fifth focuses on risks specific to LLMs used to underpin conversational agents that interact with human users, including unsafe use, manipulation or deception. The sixth discusses the risk of environmental harm, job automation, and other challenges that may have a disparate effect on different social groups or communities. In total, we review 21 risks in-depth. We discuss the points of origin of different risks and point to potential mitigation approaches. Lastly, we discuss organisational responsibilities in implementing mitigations, and the role of collaboration and participation. We highlight directions for further research, particularly on expanding the toolkit for assessing and evaluating the outlined risks in LMs.
-
----
-
-### 23. InternVL3.5: Advancing Open-Source Multimodal Models in Versatility, Reasoning, and Efficiency
-
-**Authors:** Wei-Yun Wang, Zhangwei Gao, Li-Xin Gu, et al.  
-**Year:** 2025 | **Citations:** 1,614 | **Venue:** arXiv.org  
-**Year Month:** [Aug 2025]  
-**Fields:** Computer Science  
-**URL:** [https://www.semanticscholar.org/paper/18d83103fb98905ccbce420987470eb2ea021187](https://www.semanticscholar.org/paper/18d83103fb98905ccbce420987470eb2ea021187)  
-**arXiv:** [https://arxiv.org/abs/2508.18265](https://arxiv.org/abs/2508.18265)  
-
-**Abstract:** We introduce InternVL 3.5, a new family of open-source multimodal models that significantly advances versatility, reasoning capability, and inference efficiency along the InternVL series. A key innovation is the Cascade Reinforcement Learning (Cascade RL) framework, which enhances reasoning through a two-stage process: offline RL for stable convergence and online RL for refined alignment. This coarse-to-fine training strategy leads to substantial improvements on downstream reasoning tasks, e.g., MMMU and MathVista. To optimize efficiency, we propose a Visual Resolution Router (ViR) that dynamically adjusts the resolution of visual tokens without compromising performance. Coupled with ViR, our Decoupled Vision-Language Deployment (DvD) strategy separates the vision encoder and language model across different GPUs, effectively balancing computational load. These contributions collectively enable InternVL3.5 to achieve up to a +16.0\% gain in overall reasoning performance and a 4.05$\times$ inference speedup compared to its predecessor, i.e., InternVL3. In addition, InternVL3.5 supports novel capabilities such as GUI interaction and embodied agency. Notably, our largest model, i.e., InternVL3.5-241B-A28B, attains state-of-the-art results among open-source MLLMs across general multimodal, reasoning, text, and agentic tasks -- narrowing the performance gap with leading commercial models like GPT-5. All models and code are publicly released.
-
----
-
-### 24. τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains
+### 18. τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains
 
 **Authors:** Shun-Yu Yao, Noah Shinn, Pedram Razavi, et al.  
-**Year:** 2024 | **Citations:** 1,597 | **Venue:** arXiv.org  
+**Year:** 2024 | **Citations:** 1,973 | **Venue:** arXiv.org  
 **Year Month:** [Jun 2024]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/70aa016c1f68fd5c0261f26ad20017b8307650af](https://www.semanticscholar.org/paper/70aa016c1f68fd5c0261f26ad20017b8307650af)  
@@ -812,10 +734,88 @@
 
 ---
 
+### 19. InternVL3.5: Advancing Open-Source Multimodal Models in Versatility, Reasoning, and Efficiency
+
+**Authors:** Wei-Yun Wang, Zhangwei Gao, Li-Xin Gu, et al.  
+**Year:** 2025 | **Citations:** 1,968 | **Venue:** arXiv.org  
+**Year Month:** [Aug 2025]  
+**Fields:** Computer Science  
+**URL:** [https://www.semanticscholar.org/paper/18d83103fb98905ccbce420987470eb2ea021187](https://www.semanticscholar.org/paper/18d83103fb98905ccbce420987470eb2ea021187)  
+**arXiv:** [https://arxiv.org/abs/2508.18265](https://arxiv.org/abs/2508.18265)  
+
+**Abstract:** We introduce InternVL 3.5, a new family of open-source multimodal models that significantly advances versatility, reasoning capability, and inference efficiency along the InternVL series. A key innovation is the Cascade Reinforcement Learning (Cascade RL) framework, which enhances reasoning through a two-stage process: offline RL for stable convergence and online RL for refined alignment. This coarse-to-fine training strategy leads to substantial improvements on downstream reasoning tasks, e.g., MMMU and MathVista. To optimize efficiency, we propose a Visual Resolution Router (ViR) that dynamically adjusts the resolution of visual tokens without compromising performance. Coupled with ViR, our Decoupled Vision-Language Deployment (DvD) strategy separates the vision encoder and language model across different GPUs, effectively balancing computational load. These contributions collectively enable InternVL3.5 to achieve up to a +16.0\% gain in overall reasoning performance and a 4.05$\times$ inference speedup compared to its predecessor, i.e., InternVL3. In addition, InternVL3.5 supports novel capabilities such as GUI interaction and embodied agency. Notably, our largest model, i.e., InternVL3.5-241B-A28B, attains state-of-the-art results among open-source MLLMs across general multimodal, reasoning, text, and agentic tasks -- narrowing the performance gap with leading commercial models like GPT-5. All models and code are publicly released.
+
+---
+
+### 20. HuggingGPT: Solving AI Tasks with ChatGPT and its Friends in Hugging Face
+
+**Authors:** Yongliang Shen, Kai-Tao Song, Xu Tan, et al.  
+**Year:** 2023 | **Citations:** 1,962 | **Venue:** Neural Information Processing Systems  
+**Year Month:** [Mar 2023]  
+**Fields:** Computer Science  
+**URL:** [https://www.semanticscholar.org/paper/d1120d67b700e4dfe8b39eb1e48fbdea4e1a0c43](https://www.semanticscholar.org/paper/d1120d67b700e4dfe8b39eb1e48fbdea4e1a0c43)  
+**arXiv:** [https://arxiv.org/abs/2303.17580](https://arxiv.org/abs/2303.17580)  
+
+**Abstract:** Solving complicated AI tasks with different domains and modalities is a key step toward artificial general intelligence. While there are numerous AI models available for various domains and modalities, they cannot handle complicated AI tasks autonomously. Considering large language models (LLMs) have exhibited exceptional abilities in language understanding, generation, interaction, and reasoning, we advocate that LLMs could act as a controller to manage existing AI models to solve complicated AI tasks, with language serving as a generic interface to empower this. Based on this philosophy, we present HuggingGPT, an LLM-powered agent that leverages LLMs (e.g., ChatGPT) to connect various AI models in machine learning communities (e.g., Hugging Face) to solve AI tasks. Specifically, we use ChatGPT to conduct task planning when receiving a user request, select models according to their function descriptions available in Hugging Face, execute each subtask with the selected AI model, and summarize the response according to the execution results. By leveraging the strong language capability of ChatGPT and abundant AI models in Hugging Face, HuggingGPT can tackle a wide range of sophisticated AI tasks spanning different modalities and domains and achieve impressive results in language, vision, speech, and other challenging tasks, which paves a new way towards the realization of artificial general intelligence.
+
+---
+
+### 21. Inner Monologue: Embodied Reasoning through Planning with Language Models
+
+**Authors:** Wen-Long Huang, F. Xia, Ted Xiao, et al.  
+**Year:** 2022 | **Citations:** 1,962 | **Venue:** Conference on Robot Learning  
+**Year Month:** [Jul 2022]  
+**Fields:** Computer Science  
+**URL:** [https://www.semanticscholar.org/paper/f3cf71c51b882fe3111d71c4bf104297d38197f8](https://www.semanticscholar.org/paper/f3cf71c51b882fe3111d71c4bf104297d38197f8)  
+**arXiv:** [https://arxiv.org/abs/2207.05608](https://arxiv.org/abs/2207.05608)  
+
+**Abstract:** Recent works have shown how the reasoning capabilities of Large Language Models (LLMs) can be applied to domains beyond natural language processing, such as planning and interaction for robots. These embodied problems require an agent to understand many semantic aspects of the world: the repertoire of skills available, how these skills influence the world, and how changes to the world map back to the language. LLMs planning in embodied environments need to consider not just what skills to do, but also how and when to do them - answers that change over time in response to the agent's own choices. In this work, we investigate to what extent LLMs used in such embodied contexts can reason over sources of feedback provided through natural language, without any additional training. We propose that by leveraging environment feedback, LLMs are able to form an inner monologue that allows them to more richly process and plan in robotic control scenarios. We investigate a variety of sources of feedback, such as success detection, scene description, and human interaction. We find that closed-loop language feedback significantly improves high-level instruction completion on three domains, including simulated and real table top rearrangement tasks and long-horizon mobile manipulation tasks in a kitchen environment in the real world.
+
+---
+
+### 22. Language Models as Zero-Shot Planners: Extracting Actionable Knowledge for Embodied Agents
+
+**Authors:** Wen-Long Huang, P. Abbeel, Deepak Pathak, et al.  
+**Year:** 2022 | **Citations:** 1,846 | **Venue:** International Conference on Machine Learning  
+**Year Month:** [Jan 2022]  
+**Fields:** Computer Science  
+**URL:** [https://www.semanticscholar.org/paper/92a8f7f09f3705cb5a6009a42220a6f01ea084e8](https://www.semanticscholar.org/paper/92a8f7f09f3705cb5a6009a42220a6f01ea084e8)  
+**arXiv:** [https://arxiv.org/abs/2201.07207](https://arxiv.org/abs/2201.07207)  
+
+**Abstract:** Can world knowledge learned by large language models (LLMs) be used to act in interactive environments? In this paper, we investigate the possibility of grounding high-level tasks, expressed in natural language (e.g."make breakfast"), to a chosen set of actionable steps (e.g."open fridge"). While prior work focused on learning from explicit step-by-step examples of how to act, we surprisingly find that if pre-trained LMs are large enough and prompted appropriately, they can effectively decompose high-level tasks into mid-level plans without any further training. However, the plans produced naively by LLMs often cannot map precisely to admissible actions. We propose a procedure that conditions on existing demonstrations and semantically translates the plans to admissible actions. Our evaluation in the recent VirtualHome environment shows that the resulting method substantially improves executability over the LLM baseline. The conducted human evaluation reveals a trade-off between executability and correctness but shows a promising sign towards extracting actionable knowledge from language models. Website at https://huangwl18.github.io/language-planner
+
+---
+
+### 23. Ethical and social risks of harm from Language Models
+
+**Authors:** Laura Weidinger, John F. J. Mellor, Maribeth Rauh, et al.  
+**Year:** 2021 | **Citations:** 1,799 | **Venue:** arXiv.org  
+**Year Month:** [Dec 2021]  
+**Fields:** Computer Science  
+**URL:** [https://www.semanticscholar.org/paper/fd1b829261ba04bb92e0ab60c4f6e7cea0d99fbf](https://www.semanticscholar.org/paper/fd1b829261ba04bb92e0ab60c4f6e7cea0d99fbf)  
+**arXiv:** [https://arxiv.org/abs/2112.04359](https://arxiv.org/abs/2112.04359)  
+
+**Abstract:** This paper aims to help structure the risk landscape associated with large-scale Language Models (LMs). In order to foster advances in responsible innovation, an in-depth understanding of the potential risks posed by these models is needed. A wide range of established and anticipated risks are analysed in detail, drawing on multidisciplinary expertise and literature from computer science, linguistics, and social sciences. We outline six specific risk areas: I. Discrimination, Exclusion and Toxicity, II. Information Hazards, III. Misinformation Harms, V. Malicious Uses, V. Human-Computer Interaction Harms, VI. Automation, Access, and Environmental Harms. The first area concerns the perpetuation of stereotypes, unfair discrimination, exclusionary norms, toxic language, and lower performance by social group for LMs. The second focuses on risks from private data leaks or LMs correctly inferring sensitive information. The third addresses risks arising from poor, false or misleading information including in sensitive domains, and knock-on risks such as the erosion of trust in shared information. The fourth considers risks from actors who try to use LMs to cause harm. The fifth focuses on risks specific to LLMs used to underpin conversational agents that interact with human users, including unsafe use, manipulation or deception. The sixth discusses the risk of environmental harm, job automation, and other challenges that may have a disparate effect on different social groups or communities. In total, we review 21 risks in-depth. We discuss the points of origin of different risks and point to potential mitigation approaches. Lastly, we discuss organisational responsibilities in implementing mitigations, and the role of collaboration and participation. We highlight directions for further research, particularly on expanding the toolkit for assessing and evaluating the outlined risks in LMs.
+
+---
+
+### 24. AgentBench: Evaluating LLMs as Agents
+
+**Authors:** Xiao Liu, Hao Yu, Hanchen Zhang, et al.  
+**Year:** 2023 | **Citations:** 1,785 | **Venue:** International Conference on Learning Representations  
+**Year Month:** [Aug 2023]  
+**Fields:** Computer Science  
+**URL:** [https://www.semanticscholar.org/paper/5dbf93a68b7fda600521f046dea35ea8ba9e884f](https://www.semanticscholar.org/paper/5dbf93a68b7fda600521f046dea35ea8ba9e884f)  
+**arXiv:** [https://arxiv.org/abs/2308.03688](https://arxiv.org/abs/2308.03688)  
+
+**Abstract:** The potential of Large Language Model (LLM) as agents has been widely acknowledged recently. Thus, there is an urgent need to quantitatively \textit{evaluate LLMs as agents} on challenging tasks in interactive environments. We present AgentBench, a multi-dimensional benchmark that consists of 8 distinct environments to assess LLM-as-Agent's reasoning and decision-making abilities. Our extensive test over \num API-based and open-sourced (OSS) LLMs shows that, while top commercial LLMs present a strong ability of acting as agents in complex environments, there is a significant disparity in performance between them and many OSS competitors that are no larger than 70B. We identify the typical reasons of failures in environments and LLMs, showing that poor long-term reasoning, decision-making, and instruction following abilities are the main obstacles for developing usable LLM agents. Improving instruction following and training on high quality multi-round alignment data could improve agent performance. And different from existing assumptions, training on code present ambivalent impacts on different agent tasks. Datasets, environments, and an integrated evaluation package for AgentBench are released at https://github.com/THUDM/AgentBench.
+
+---
+
 ### 25. WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents
 
 **Authors:** Shunyu Yao, Howard Chen, John Yang, et al.  
-**Year:** 2022 | **Citations:** 1,587 | **Venue:** Neural Information Processing Systems  
+**Year:** 2022 | **Citations:** 1,756 | **Venue:** Neural Information Processing Systems  
 **Year Month:** [Jul 2022]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/23525374cfd3af714f3ffb7a203b1ef3253333fe](https://www.semanticscholar.org/paper/23525374cfd3af714f3ffb7a203b1ef3253333fe)  
@@ -828,7 +828,7 @@
 ### 26. Mind2Web: Towards a Generalist Agent for the Web
 
 **Authors:** Xiang Deng, Yu Gu, Boyuan Zheng, et al.  
-**Year:** 2023 | **Citations:** 1,585 | **Venue:** Neural Information Processing Systems  
+**Year:** 2023 | **Citations:** 1,755 | **Venue:** Neural Information Processing Systems  
 **Year Month:** [Jun 2023]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/58f8925a8b87054ad0635a6398a7fe24935b1604](https://www.semanticscholar.org/paper/58f8925a8b87054ad0635a6398a7fe24935b1604)  
@@ -838,23 +838,10 @@
 
 ---
 
-### 27. AgentBench: Evaluating LLMs as Agents
-
-**Authors:** Xiao Liu, Hao Yu, Hanchen Zhang, et al.  
-**Year:** 2023 | **Citations:** 1,544 | **Venue:** International Conference on Learning Representations  
-**Year Month:** [Aug 2023]  
-**Fields:** Computer Science  
-**URL:** [https://www.semanticscholar.org/paper/5dbf93a68b7fda600521f046dea35ea8ba9e884f](https://www.semanticscholar.org/paper/5dbf93a68b7fda600521f046dea35ea8ba9e884f)  
-**arXiv:** [https://arxiv.org/abs/2308.03688](https://arxiv.org/abs/2308.03688)  
-
-**Abstract:** The potential of Large Language Model (LLM) as agents has been widely acknowledged recently. Thus, there is an urgent need to quantitatively \textit{evaluate LLMs as agents} on challenging tasks in interactive environments. We present AgentBench, a multi-dimensional benchmark that consists of 8 distinct environments to assess LLM-as-Agent's reasoning and decision-making abilities. Our extensive test over \num API-based and open-sourced (OSS) LLMs shows that, while top commercial LLMs present a strong ability of acting as agents in complex environments, there is a significant disparity in performance between them and many OSS competitors that are no larger than 70B. We identify the typical reasons of failures in environments and LLMs, showing that poor long-term reasoning, decision-making, and instruction following abilities are the main obstacles for developing usable LLM agents. Improving instruction following and training on high quality multi-round alignment data could improve agent performance. And different from existing assumptions, training on code present ambivalent impacts on different agent tasks. Datasets, environments, and an integrated evaluation package for AgentBench are released at https://github.com/THUDM/AgentBench.
-
----
-
-### 28. Encouraging Divergent Thinking in Large Language Models through Multi-Agent Debate
+### 27. Encouraging Divergent Thinking in Large Language Models through Multi-Agent Debate
 
 **Authors:** Tian Liang, Zhiwei He, Wenxiang Jiao, et al.  
-**Year:** 2023 | **Citations:** 1,494 | **Venue:** Conference on Empirical Methods in Natural Language Processing  
+**Year:** 2023 | **Citations:** 1,628 | **Venue:** Conference on Empirical Methods in Natural Language Processing  
 **Year Month:** [May 2023]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/385c74957858e7d6856d48e72b5a902b4c1aa28c](https://www.semanticscholar.org/paper/385c74957858e7d6856d48e72b5a902b4c1aa28c)  
@@ -864,10 +851,10 @@
 
 ---
 
-### 29. Augmenting large language models with chemistry tools
+### 28. Augmenting large language models with chemistry tools
 
 **Authors:** Andrés M Bran, Sam Cox, Oliver Schilter, et al.  
-**Year:** 2023 | **Citations:** 1,397 | **Venue:** Nature Machine Intelligence  
+**Year:** 2023 | **Citations:** 1,620 | **Venue:** Nature Machine Intelligence  
 **Year Month:** [Apr 2023]  
 **Fields:** Physics, Mathematics, Medicine, Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/354dcdebf3f8b5feeed5c62090e0bc1f0c28db06](https://www.semanticscholar.org/paper/354dcdebf3f8b5feeed5c62090e0bc1f0c28db06)  
@@ -877,10 +864,10 @@
 
 ---
 
-### 30. ChatDev: Communicative Agents for Software Development
+### 29. ChatDev: Communicative Agents for Software Development
 
 **Authors:** Cheng Qian, Wei Liu, Hongzhang Liu, et al.  
-**Year:** 2023 | **Citations:** 1,379 | **Venue:** Annual Meeting of the Association for Computational Linguistics  
+**Year:** 2023 | **Citations:** 1,581 | **Venue:** Annual Meeting of the Association for Computational Linguistics  
 **Year Month:** [Jul 2023]  
 **Fields:** Computer Science  
 **URL:** [https://www.semanticscholar.org/paper/9474b463654fd92a62c103b21f95aed94b087907](https://www.semanticscholar.org/paper/9474b463654fd92a62c103b21f95aed94b087907)  
