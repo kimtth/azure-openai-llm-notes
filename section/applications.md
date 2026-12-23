@@ -641,6 +641,7 @@
 - [Hugging Face MCP Course🤗](https://huggingface.co/mcp-course): Model Context Protocol (MCP) Course
 - [jcodemunch-mcp](https://github.com/jgravelle/jcodemunch-mcp): Precise AST-based GitHub code retrieval for AI agents. [Feb 2026] ![**github stars**](https://img.shields.io/github/stars/jgravelle/jcodemunch-mcp?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [korean-law-mcp](https://github.com/chrisryugj/korean-law-mcp): MCP server exposing Korean legal APIs with search, citation verification, impact graphs, time-travel diffs, and action plans. ![**github stars**](https://img.shields.io/github/stars/chrisryugj/korean-law-mcp?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
+- [Maestro B2B Ad Library](https://maestrogtm.com/b2b-ad-library/connect/): Search LinkedIn and Meta ads by advertiser or phrase and compare their landing pages. [Dec 2026]
 - [mcp-agent](https://github.com/lastmile-ai/mcp-agent): Build effective agents using Model Context Protocol and simple workflow patterns [Dec 2024] ![**github stars**](https://img.shields.io/github/stars/lastmile-ai/mcp-agent?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [MCP Apps](https://modelcontextprotocol.io/extensions/apps/overview): MCP extension for interactive HTML apps that render inside chat hosts through sandboxed iframes and postMessage. [2026]
 - [MCP Registry](https://github.com/mcp): Github. centralizes Model Context Protocol (MCP) servers, facilitating the discovery and integration of AI tools with external data sources and services. [16 Sep 2025]
