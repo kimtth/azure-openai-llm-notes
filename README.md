@@ -146,6 +146,7 @@ Refereces: [DailyDoseOfDS - *Evolution of the Agent Landscape*](https://blog.dai
 
 **[⬆ back to top](#azure-openai--llm-wiki)**
 
+<!--
 ## 🧭 Start Here: Choose a Goal
 
 Pick the outcome closest to your task and follow the links in order. Each path is a short starting point, not a required sequence.
@@ -161,6 +162,7 @@ Pick the outcome closest to your task and follow the links in order. Each path i
 | **Train or evaluate a model** | [Datasets for LLM Training](section/tools_extra.md#datasets-for-llm-training) → [Training & Fine-tuning](section/applications.md#training--fine-tuning) → [Evaluating Large Language Models](section/tools_extra.md#evaluating-large-language-models) → [Evaluation Metrics](section/tools_extra.md#evaluation-metrics) |
 | **Operate an application in production** | [Architecture & Reference Designs](section/azure.md#architecture--reference-designs) → [Safety, Security & LLMOps](section/azure.md#safety-security--llmops) → [LLMOps](section/tools_extra.md#llmops-large-language-model-operations) → [Evaluation](section/tools_extra.md#evaluating-large-language-models) |
 | **Explore LLM research** | [Model Landscape](section/models_research.md#large-language-model-landscape) → [Survey and Reference](section/models_research.md#survey-and-reference) → [LLM Research](section/models_research.md#llm-research-ranked-by-cite-count-150) |
+-->
 
 ## 📖 Legend & Notation
 
