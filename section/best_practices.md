@@ -409,6 +409,7 @@
 - [Guardrails Hub](https://hub.guardrailsai.com): Guardrails for common LLM validation use cases.
 - [LlamaFirewall](https://github.com/meta-llama/PurpleLlama/tree/main/LlamaFirewall): Scans and filters AI inputs to block prompt injections and malicious content. [29 Apr 2025]
 - [LLM Security Basics: The Full Threat Model](https://blog.bytebytego.com/p/llm-security-basics-the-full-threat): Threat-model overview for LLM applications, spanning prompt injection, sensitive data, tools, RAG, and supply-chain risks. [2026]
+- [MCP clients compared](https://agentparts.dev/data/mcp-clients/): Compares documented OAuth and custom header support across 45 environments, flagging client-specific restrictions. [Dec 2026]
 - [MITRE ATLAS](https://atlas.mitre.org/):💡A living knowledge base of adversary tactics, techniques, mitigations, and case studies for predictive, generative, and agentic AI systems, including prompt injection, RAG poisoning, and tool poisoning.
 - [Model Cards for Model Reporting📑](https://arxiv.org/abs/1810.03993):🏆Standardizes model documentation for intended use, performance characteristics, caveats, and fairness considerations. [Oct 2018]
 - [NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails): Building trustworthy, safe, and secure LLM conversational systems. [Apr 2023]
