@@ -660,6 +660,7 @@
 - [Programmatic Tool Calling (PTC) Demo](https://github.com/Chen-zexi/open-ptc-agent): An open source implementation of code execution with MCP (Programatic Tool Calling) [Nov 2025] ![**github stars**](https://img.shields.io/github/stars/Chen-zexi/open-ptc-agent?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [prompt-to-asset](https://github.com/MohamedAbdallah-14/prompt-to-asset): MCP server that routes image-generation prompts to 30+ models (DALL-E, Stable Diffusion, Flux, Ideogram, and more) through a single interface. [Apr 2025] ![**github stars**](https://img.shields.io/github/stars/MohamedAbdallah-14/prompt-to-asset?style=flat&label=%20&color=f0f1f2&cacheSeconds=360000)
 - [Sequential Thinking MCP Server](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking): MCP tool for iterative, revisable, and branching problem decomposition. [2026]
+- [Zipline](https://zipline.fast/docs/mcp): Hosted MCP server (Streamable HTTP at `https://zipline.fast/mcp`, OAuth) that lets agents find failed GitHub Actions runs on Zipline, read the job logs, rerun or cancel jobs and check what they cost. [Dec 2026]
 
 ### **Coding & Research**
 
